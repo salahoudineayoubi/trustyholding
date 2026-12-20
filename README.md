@@ -33,3 +33,15 @@ npm run build
 ```
 
 Le script envoie chaque photo et vidéo de `media.ts` sur Cloudinary et écrit `src/constants/cloudinary_media.json`. Le secret reste sur votre machine : il n'est jamais inclus dans le site. Tout emplacement absent de ce fichier est servi depuis Pexels.
+
+## Déploiement automatique (comme about.kolayexpress.com)
+
+- **GitHub Actions** (`.github/workflows/ci.yml`) : à chaque push/PR → install, type-check, contrôle des traductions, build, vérification SEO.
+- **DigitalOcean App Platform** (`.do/app.yaml`) : rebuild + mise en ligne automatique à chaque push sur `main`.
+  Création unique : App Platform → Create App → GitHub → `salahoudineayoubi/trustyholding`, branche `main`, puis coller `.do/app.yaml` dans Settings → App Spec (ou `doctl apps create --spec .do/app.yaml`).
+  Ensuite pointer le DNS de `trustyholding.com` / `www` vers l'app (CNAME donné par DigitalOcean, ou via Cloudflare).
+- Hébergement Apache/cPanel possible aussi : uploader `build/` (le `.htaccess` est inclus).
+
+## SEO
+
+`npm run build` génère, après le build React, une page HTML statique par route (title, description, canonical, hreflang en/fr/tr/ar, Open Graph, Twitter, JSON-LD), `sitemap.xml`, `robots.txt` et `404.html` (`scripts/seo-build.js`).
