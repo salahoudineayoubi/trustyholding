@@ -1,0 +1,834 @@
+{
+  "divisions": [
+    {
+      "slug": "freight-forwarding",
+      "icon": "Ship",
+      "title": {
+        "en": "Freight Forwarding",
+        "fr": "Transit & Fret international",
+        "tr": "Uluslararası Taşımacılık",
+        "ar": "الشحن والتخليص"
+      },
+      "tagline": {
+        "en": "Sea, air & road — door to door from Türkiye",
+        "fr": "Maritime, aérien & routier — porte à porte depuis la Turquie",
+        "tr": "Deniz, hava ve kara — Türkiye'den kapıdan kapıya",
+        "ar": "بحرًا وجوًا وبرًا — من الباب إلى الباب انطلاقًا من تركيا"
+      },
+      "summary": {
+        "en": "We book, consolidate, seal and track your cargo from Turkish factories to your warehouse: FCL & LCL ocean freight, air cargo and road transport across Europe, the Middle East and Africa.",
+        "fr": "Nous réservons, groupons, scellons et suivons vos marchandises des usines turques jusqu'à votre entrepôt : conteneurs complets et groupage maritime, fret aérien et transport routier vers l'Europe, le Moyen-Orient et l'Afrique.",
+        "tr": "Yükünüzü Türk fabrikalarından deponuza kadar rezerve ediyor, konsolide ediyor, mühürlüyor ve takip ediyoruz: FCL ve LCL deniz yolu, hava kargo ve Avrupa, Orta Doğu ve Afrika'ya kara taşımacılığı.",
+        "ar": "نحجز شحناتكم ونجمعها ونختمها ونتتبعها من المصانع التركية حتى مستودعكم: حاويات كاملة وشحن مجمّع بحري، شحن جوي ونقل بري إلى أوروبا والشرق الأوسط وأفريقيا."
+      },
+      "highlights": [
+        {
+          "title": {
+            "en": "Ocean freight",
+            "fr": "Fret maritime",
+            "tr": "Deniz yolu",
+            "ar": "الشحن البحري"
+          },
+          "text": {
+            "en": "FCL 20'/40'/HC, LCL consolidation, reefer and out-of-gauge from Istanbul, Mersin and Izmir ports.",
+            "fr": "FCL 20'/40'/HC, groupage LCL, reefer et hors-gabarit depuis Istanbul, Mersin et Izmir.",
+            "tr": "İstanbul, Mersin ve İzmir limanlarından FCL 20'/40'/HC, LCL konsolidasyon, frigorifik ve proje yükleri.",
+            "ar": "حاويات 20 و40 قدم، شحن مجمّع، مبرّد وبضائع خاصة من موانئ إسطنبول ومرسين وإزمير."
+          }
+        },
+        {
+          "title": {
+            "en": "Air cargo",
+            "fr": "Fret aérien",
+            "tr": "Hava kargo",
+            "ar": "الشحن الجوي"
+          },
+          "text": {
+            "en": "Express and consolidated air freight via Istanbul — one of the world's best-connected cargo hubs.",
+            "fr": "Fret aérien express et groupé via Istanbul, l'un des hubs cargo les mieux connectés au monde.",
+            "tr": "Dünyanın en bağlantılı kargo merkezlerinden İstanbul üzerinden ekspres ve konsolide hava kargo.",
+            "ar": "شحن جوي سريع ومجمّع عبر إسطنبول، أحد أكثر مراكز الشحن ارتباطًا في العالم."
+          }
+        },
+        {
+          "title": {
+            "en": "Road transport",
+            "fr": "Transport routier",
+            "tr": "Kara taşımacılığı",
+            "ar": "النقل البري"
+          },
+          "text": {
+            "en": "FTL & LTL trucking to Europe, the Caucasus and the Middle East with TIR coverage.",
+            "fr": "Camions complets et groupage vers l'Europe, le Caucase et le Moyen-Orient sous carnet TIR.",
+            "tr": "TIR kapsamında Avrupa, Kafkasya ve Orta Doğu'ya komple ve parsiyel kara taşımacılığı.",
+            "ar": "نقل بالشاحنات الكاملة والجزئية إلى أوروبا والقوقاز والشرق الأوسط بنظام TIR."
+          }
+        },
+        {
+          "title": {
+            "en": "Sealed & tracked",
+            "fr": "Scellé & suivi",
+            "tr": "Mühürlü ve takipli",
+            "ar": "مختوم ومتتبَّع"
+          },
+          "text": {
+            "en": "Your goods are sealed by our team at loading and followed milestone by milestone until delivery.",
+            "fr": "Vos marchandises sont scellées par notre équipe au chargement et suivies étape par étape jusqu'à la livraison.",
+            "tr": "Yükleriniz yüklemede ekibimiz tarafından mühürlenir ve teslimata kadar adım adım izlenir.",
+            "ar": "تُختم بضائعكم من قبل فريقنا عند التحميل وتُتابع مرحلة بمرحلة حتى التسليم."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "international-trade",
+      "icon": "Globe2",
+      "title": {
+        "en": "International Trade",
+        "fr": "Commerce international",
+        "tr": "Uluslararası Ticaret",
+        "ar": "التجارة الدولية"
+      },
+      "tagline": {
+        "en": "Turkish manufacturing, sourced and delivered",
+        "fr": "Le meilleur de l'industrie turque, sourcé et livré",
+        "tr": "Türk üretimi, tedarik edilir ve teslim edilir",
+        "ar": "أفضل الصناعة التركية، نوفّرها ونوصلها"
+      },
+      "summary": {
+        "en": "We work with the largest manufacturers in Türkiye to supply furniture, lighting, construction materials, machinery, agricultural equipment and food products — with factory audits, quality control and negotiated prices.",
+        "fr": "Nous travaillons avec les plus grands industriels de Turquie pour fournir mobilier, luminaires, matériaux de construction, machines, équipements agricoles et produits alimentaires, avec audit d'usine, contrôle qualité et prix négociés.",
+        "tr": "Türkiye'nin en büyük üreticileriyle çalışarak mobilya, aydınlatma, yapı malzemeleri, makine, tarım ekipmanı ve gıda ürünleri tedarik ediyoruz: fabrika denetimi, kalite kontrol ve pazarlıklı fiyatlarla.",
+        "ar": "نعمل مع أكبر المصنّعين في تركيا لتوريد الأثاث والإنارة ومواد البناء والآلات والمعدات الزراعية والمنتجات الغذائية، مع تدقيق المصانع ومراقبة الجودة وأسعار تفاوضية."
+      },
+      "highlights": [
+        {
+          "title": {
+            "en": "Supplier sourcing",
+            "fr": "Sourcing fournisseurs",
+            "tr": "Tedarikçi bulma",
+            "ar": "البحث عن الموردين"
+          },
+          "text": {
+            "en": "Shortlist of vetted factories, samples and comparative quotes within days.",
+            "fr": "Sélection d'usines vérifiées, échantillons et devis comparatifs en quelques jours.",
+            "tr": "Birkaç gün içinde doğrulanmış fabrikalar, numuneler ve karşılaştırmalı teklifler.",
+            "ar": "قائمة مصانع موثوقة وعينات وعروض أسعار مقارنة خلال أيام."
+          }
+        },
+        {
+          "title": {
+            "en": "Quality control",
+            "fr": "Contrôle qualité",
+            "tr": "Kalite kontrol",
+            "ar": "مراقبة الجودة"
+          },
+          "text": {
+            "en": "Pre-shipment inspection, weighing and loading supervision on site.",
+            "fr": "Inspection avant expédition, pesée et supervision du chargement sur site.",
+            "tr": "Sevkiyat öncesi denetim, tartım ve yerinde yükleme gözetimi.",
+            "ar": "فحص قبل الشحن ووزن وإشراف ميداني على التحميل."
+          }
+        },
+        {
+          "title": {
+            "en": "Negotiation & payment security",
+            "fr": "Négociation & sécurité des paiements",
+            "tr": "Pazarlık ve ödeme güvenliği",
+            "ar": "التفاوض وأمان الدفع"
+          },
+          "text": {
+            "en": "We negotiate in Turkish, contract clearly and release payments against milestones.",
+            "fr": "Nous négocions en turc, contractualisons clairement et libérons les paiements par étapes.",
+            "tr": "Türkçe pazarlık eder, net sözleşme yapar ve ödemeleri aşamalara göre serbest bırakırız.",
+            "ar": "نتفاوض بالتركية ونبرم عقودًا واضحة ونحرّر الدفعات حسب المراحل."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "customs-compliance",
+      "icon": "FileCheck2",
+      "title": {
+        "en": "Customs & Compliance",
+        "fr": "Douane & conformité",
+        "tr": "Gümrük ve Mevzuat",
+        "ar": "التخليص الجمركي والامتثال"
+      },
+      "tagline": {
+        "en": "Accurate declarations, no surprises at the border",
+        "fr": "Des déclarations exactes, aucune surprise à la frontière",
+        "tr": "Doğru beyannameler, sınırda sürpriz yok",
+        "ar": "تصاريح دقيقة، بلا مفاجآت على الحدود"
+      },
+      "summary": {
+        "en": "Export declarations, certificates of origin, EUR.1 / ATR, phytosanitary and conformity documents — prepared right the first time to keep you compliant.",
+        "fr": "Déclarations d'export, certificats d'origine, EUR.1 / ATR, documents phytosanitaires et de conformité, préparés correctement du premier coup pour rester conforme.",
+        "tr": "İhracat beyannameleri, menşe şahadetnameleri, EUR.1 / ATR, bitki sağlığı ve uygunluk belgeleri — ilk seferde doğru hazırlanır.",
+        "ar": "تصاريح التصدير، شهادات المنشأ، EUR.1 / ATR، الوثائق الصحية النباتية ووثائق المطابقة — مُعدّة بدقة من المرة الأولى."
+      },
+      "highlights": [
+        {
+          "title": {
+            "en": "Documentation",
+            "fr": "Documentation",
+            "tr": "Belgelendirme",
+            "ar": "التوثيق"
+          },
+          "text": {
+            "en": "Commercial invoice, packing list, B/L, AWB and CMR checked before departure.",
+            "fr": "Facture, liste de colisage, B/L, LTA et CMR vérifiés avant départ.",
+            "tr": "Fatura, çeki listesi, konşimento, AWB ve CMR kalkıştan önce kontrol edilir.",
+            "ar": "الفاتورة وقائمة التعبئة وبوليصة الشحن وAWB وCMR تُراجع قبل المغادرة."
+          }
+        },
+        {
+          "title": {
+            "en": "Reports on your shipments",
+            "fr": "Rapports sur vos expéditions",
+            "tr": "Sevkiyat raporları",
+            "ar": "تقارير عن شحناتكم"
+          },
+          "text": {
+            "en": "Bespoke reports — the information you need, at your fingertips.",
+            "fr": "Des rapports sur mesure : l'information utile, à portée de main.",
+            "tr": "İhtiyacınız olan bilgi, parmaklarınızın ucunda.",
+            "ar": "تقارير مخصّصة — المعلومة التي تحتاجونها في متناول يدكم."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "consulting-engineering",
+      "icon": "Compass",
+      "title": {
+        "en": "Consultancy & Engineering",
+        "fr": "Conseil & ingénierie",
+        "tr": "Danışmanlık ve Mühendislik",
+        "ar": "الاستشارات والهندسة"
+      },
+      "tagline": {
+        "en": "Advice tailored to your project",
+        "fr": "Un conseil taillé pour votre projet",
+        "tr": "Projenize özel danışmanlık",
+        "ar": "استشارة مصمّمة لمشروعكم"
+      },
+      "summary": {
+        "en": "We study your project, research the market and the technology, detect issues early and design the most cost-effective way to equip, build or import.",
+        "fr": "Nous étudions votre projet, analysons le marché et la technologie, détectons les problèmes en amont et concevons la solution la plus rentable pour équiper, construire ou importer.",
+        "tr": "Projenizi inceliyor, pazarı ve teknolojiyi araştırıyor, sorunları erkenden tespit ediyor ve en uygun maliyetli çözümü tasarlıyoruz.",
+        "ar": "ندرس مشروعكم ونبحث السوق والتقنية ونكتشف المشكلات مبكرًا ونصمّم الحل الأكثر جدوى للتجهيز أو البناء أو الاستيراد."
+      },
+      "highlights": [
+        {
+          "title": {
+            "en": "Turnkey production lines",
+            "fr": "Lignes de production clé en main",
+            "tr": "Anahtar teslim üretim hatları",
+            "ar": "خطوط إنتاج جاهزة"
+          },
+          "text": {
+            "en": "Brick, food-processing and agricultural lines specified, installed and commissioned.",
+            "fr": "Lignes briqueterie, agroalimentaire et agricoles spécifiées, installées et mises en service.",
+            "tr": "Tuğla, gıda işleme ve tarım hatlarının tasarımı, kurulumu ve devreye alınması.",
+            "ar": "خطوط الطوب والصناعات الغذائية والزراعية: تصميم وتركيب وتشغيل."
+          }
+        },
+        {
+          "title": {
+            "en": "Market entry",
+            "fr": "Accès au marché",
+            "tr": "Pazara giriş",
+            "ar": "دخول السوق"
+          },
+          "text": {
+            "en": "Feasibility, landed-cost studies and supplier strategy before you commit.",
+            "fr": "Faisabilité, coût rendu et stratégie fournisseurs avant tout engagement.",
+            "tr": "Taahhütten önce fizibilite, varış maliyeti ve tedarik stratejisi.",
+            "ar": "دراسات الجدوى والتكلفة الواصلة واستراتيجية الموردين قبل الالتزام."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "construction-projects",
+      "icon": "Building2",
+      "title": {
+        "en": "Construction Projects",
+        "fr": "Projets de construction",
+        "tr": "İnşaat Projeleri",
+        "ar": "مشاريع البناء"
+      },
+      "tagline": {
+        "en": "Materials and finishing for builders and developers",
+        "fr": "Matériaux et finitions pour constructeurs et promoteurs",
+        "tr": "Müteahhit ve geliştiriciler için malzeme ve ince işler",
+        "ar": "مواد وتشطيبات للمقاولين والمطوّرين"
+      },
+      "summary": {
+        "en": "Marble, tiles, sanitary ware, steel and interior doors, aluminium and PVC profiles, lighting and furniture packages — consolidated per project and shipped on schedule.",
+        "fr": "Marbre, carrelage, sanitaires, portes blindées et intérieures, profilés aluminium et PVC, luminaires et mobilier, regroupés par projet et livrés dans les délais.",
+        "tr": "Mermer, seramik, vitrifiye, çelik ve iç kapılar, alüminyum ve PVC profiller, aydınlatma ve mobilya paketleri — proje bazında konsolide edilip zamanında sevk edilir.",
+        "ar": "رخام وبلاط وأدوات صحية وأبواب فولاذية وداخلية وقطاعات ألمنيوم وPVC وحزم إنارة وأثاث — تُجمّع لكل مشروع وتُشحن في موعدها."
+      },
+      "highlights": [
+        {
+          "title": {
+            "en": "Project packages",
+            "fr": "Lots par projet",
+            "tr": "Proje paketleri",
+            "ar": "حزم المشاريع"
+          },
+          "text": {
+            "en": "Hotels, residences, hospitals and offices furnished from a single partner.",
+            "fr": "Hôtels, résidences, hôpitaux et bureaux équipés par un seul partenaire.",
+            "tr": "Oteller, konutlar, hastaneler ve ofisler tek bir ortaktan donatılır.",
+            "ar": "فنادق ومساكن ومستشفيات ومكاتب مجهّزة من شريك واحد."
+          }
+        }
+      ]
+    },
+    {
+      "slug": "medical-lab-equipment",
+      "icon": "Stethoscope",
+      "title": {
+        "en": "Medical & Lab Equipment",
+        "fr": "Équipement médical & laboratoire",
+        "tr": "Tıbbi ve Laboratuvar Ekipmanı",
+        "ar": "المعدات الطبية والمخبرية"
+      },
+      "tagline": {
+        "en": "Certified equipment for clinics, hospitals and labs",
+        "fr": "Équipements certifiés pour cliniques, hôpitaux et laboratoires",
+        "tr": "Klinik, hastane ve laboratuvarlar için sertifikalı ekipman",
+        "ar": "معدات معتمدة للعيادات والمستشفيات والمختبرات"
+      },
+      "summary": {
+        "en": "Hospital beds, monitors, diagnostic and laboratory instruments, consumables and modular clinics, sourced from CE-marked Turkish manufacturers.",
+        "fr": "Lits médicalisés, moniteurs, instruments de diagnostic et de laboratoire, consommables et cliniques modulaires, auprès de fabricants turcs certifiés CE.",
+        "tr": "Hastane yatakları, monitörler, tanı ve laboratuvar cihazları, sarf malzemeleri ve modüler klinikler — CE işaretli Türk üreticilerden.",
+        "ar": "أسرّة المستشفيات وأجهزة المراقبة وأدوات التشخيص والمختبر والمستهلكات والعيادات الجاهزة، من مصنّعين أتراك حاصلين على علامة CE."
+      },
+      "highlights": []
+    }
+  ],
+  "categories": [
+    {
+      "slug": "furniture",
+      "name": {
+        "en": "Furniture",
+        "fr": "Mobilier",
+        "tr": "Mobilya",
+        "ar": "الأثاث"
+      },
+      "description": {
+        "en": "Living rooms, kitchens, offices and hospitality furniture from Türkiye's furniture capitals.",
+        "fr": "Salons, cuisines, bureaux et mobilier d'hôtellerie des capitales turques du meuble.",
+        "tr": "Türkiye'nin mobilya merkezlerinden salon, mutfak, ofis ve otel mobilyaları.",
+        "ar": "صالونات ومطابخ ومكاتب وأثاث فندقي من عواصم الأثاث التركية."
+      },
+      "children": [
+        {
+          "slug": "living-room-set",
+          "name": {
+            "en": "Living room sets",
+            "fr": "Salons",
+            "tr": "Oturma odası takımları",
+            "ar": "أطقم غرف المعيشة"
+          }
+        },
+        {
+          "slug": "kitchen-furniture",
+          "name": {
+            "en": "Kitchen furniture",
+            "fr": "Cuisines",
+            "tr": "Mutfak mobilyaları",
+            "ar": "أثاث المطابخ"
+          }
+        },
+        {
+          "slug": "office-furniture",
+          "name": {
+            "en": "Office furniture",
+            "fr": "Mobilier de bureau",
+            "tr": "Ofis mobilyaları",
+            "ar": "أثاث المكاتب"
+          }
+        },
+        {
+          "slug": "rugs-carpets",
+          "name": {
+            "en": "Rugs & carpets",
+            "fr": "Tapis & moquettes",
+            "tr": "Halı ve kilim",
+            "ar": "السجاد"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "construction-materials",
+      "name": {
+        "en": "Construction materials",
+        "fr": "Matériaux de construction",
+        "tr": "Yapı malzemeleri",
+        "ar": "مواد البناء"
+      },
+      "description": {
+        "en": "Finishing materials and sanitary ware for residential and commercial projects.",
+        "fr": "Matériaux de finition et sanitaires pour projets résidentiels et commerciaux.",
+        "tr": "Konut ve ticari projeler için ince yapı malzemeleri ve vitrifiye.",
+        "ar": "مواد التشطيب والأدوات الصحية للمشاريع السكنية والتجارية."
+      },
+      "children": [
+        {
+          "slug": "marbles-tiles",
+          "name": {
+            "en": "Marble & tiles",
+            "fr": "Marbre & carrelage",
+            "tr": "Mermer ve seramik",
+            "ar": "الرخام والبلاط"
+          }
+        },
+        {
+          "slug": "bathrooms",
+          "name": {
+            "en": "Bathrooms & sanitary ware",
+            "fr": "Salles de bain & sanitaires",
+            "tr": "Banyo ve vitrifiye",
+            "ar": "الحمامات والأدوات الصحية"
+          }
+        },
+        {
+          "slug": "doors",
+          "name": {
+            "en": "Steel & interior doors",
+            "fr": "Portes blindées & intérieures",
+            "tr": "Çelik ve iç kapılar",
+            "ar": "الأبواب الفولاذية والداخلية"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lighting",
+      "name": {
+        "en": "Lighting",
+        "fr": "Luminaires",
+        "tr": "Aydınlatma",
+        "ar": "الإنارة"
+      },
+      "description": {
+        "en": "Decorative and architectural lighting.",
+        "fr": "Éclairage décoratif et architectural.",
+        "tr": "Dekoratif ve mimari aydınlatma.",
+        "ar": "إنارة زخرفية ومعمارية."
+      },
+      "children": [
+        {
+          "slug": "chandeliers",
+          "name": {
+            "en": "Chandeliers",
+            "fr": "Lustres",
+            "tr": "Avizeler",
+            "ar": "الثريات"
+          }
+        },
+        {
+          "slug": "wall-lamps",
+          "name": {
+            "en": "Wall lamps",
+            "fr": "Appliques",
+            "tr": "Aplikler",
+            "ar": "الإضاءة الجدارية"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "machinery",
+      "name": {
+        "en": "Machinery",
+        "fr": "Machines industrielles",
+        "tr": "Makineler",
+        "ar": "الآلات"
+      },
+      "description": {
+        "en": "Industrial machines and complete production lines.",
+        "fr": "Machines industrielles et lignes de production complètes.",
+        "tr": "Endüstriyel makineler ve komple üretim hatları.",
+        "ar": "آلات صناعية وخطوط إنتاج متكاملة."
+      },
+      "children": [
+        {
+          "slug": "bricks-machines",
+          "name": {
+            "en": "Brick & block machines",
+            "fr": "Machines à briques & parpaings",
+            "tr": "Tuğla ve briket makineleri",
+            "ar": "آلات الطوب والبلوك"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "livestock-agriculture",
+      "name": {
+        "en": "Livestock & agriculture",
+        "fr": "Élevage & agriculture",
+        "tr": "Hayvancılık ve tarım",
+        "ar": "الثروة الحيوانية والزراعة"
+      },
+      "description": {
+        "en": "Farm machinery, poultry and livestock equipment.",
+        "fr": "Machines agricoles, équipements avicoles et d'élevage.",
+        "tr": "Tarım makineleri, kümes ve hayvancılık ekipmanları.",
+        "ar": "آلات زراعية ومعدات الدواجن والمواشي."
+      },
+      "children": [
+        {
+          "slug": "agricultural-machines",
+          "name": {
+            "en": "Agricultural machines",
+            "fr": "Machines agricoles",
+            "tr": "Tarım makineleri",
+            "ar": "الآلات الزراعية"
+          }
+        },
+        {
+          "slug": "incubators-hatchers",
+          "name": {
+            "en": "Incubators & hatchers",
+            "fr": "Couveuses & éclosoirs",
+            "tr": "Kuluçka makineleri",
+            "ar": "الحاضنات والمفرخات"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "foods-beverages",
+      "name": {
+        "en": "Foods & beverages",
+        "fr": "Agroalimentaire",
+        "tr": "Gıda ve içecek",
+        "ar": "الأغذية والمشروبات"
+      },
+      "description": {
+        "en": "Dry food, confectionery, oils and beverages from certified Turkish producers.",
+        "fr": "Épicerie sèche, confiserie, huiles et boissons de producteurs turcs certifiés.",
+        "tr": "Sertifikalı Türk üreticilerden kuru gıda, şekerleme, yağ ve içecekler.",
+        "ar": "أغذية جافة وحلويات وزيوت ومشروبات من منتجين أتراك معتمدين."
+      },
+      "children": []
+    },
+    {
+      "slug": "medical-equipment",
+      "name": {
+        "en": "Medical & lab equipment",
+        "fr": "Médical & laboratoire",
+        "tr": "Tıbbi ve laboratuvar",
+        "ar": "المعدات الطبية والمخبرية"
+      },
+      "description": {
+        "en": "Hospital furniture, diagnostics, lab instruments and consumables.",
+        "fr": "Mobilier hospitalier, diagnostic, instruments de laboratoire et consommables.",
+        "tr": "Hastane mobilyası, tanı, laboratuvar cihazları ve sarf malzemeleri.",
+        "ar": "أثاث المستشفيات وأجهزة التشخيص وأدوات المختبر والمستهلكات."
+      },
+      "children": []
+    }
+  ],
+  "products": [
+    {
+      "slug": "madrid-living-room-set",
+      "category": "living-room-set",
+      "featured": true,
+      "name": {
+        "en": "Madrid living room set",
+        "fr": "Salon Madrid",
+        "tr": "Madrid oturma grubu",
+        "ar": "طقم صالون مدريد"
+      },
+      "summary": {
+        "en": "Contemporary sofa set with solid-wood frame and premium fabrics — 3+3+1+1 configuration.",
+        "fr": "Salon contemporain, structure bois massif et tissus premium — configuration 3+3+1+1.",
+        "tr": "Masif ahşap iskeletli, premium kumaşlı modern koltuk takımı — 3+3+1+1.",
+        "ar": "طقم كنب عصري بهيكل خشبي متين وأقمشة فاخرة — 3+3+1+1."
+      },
+      "moq": "1 set",
+      "specs": [
+        {
+          "label": "Frame",
+          "value": "Solid beech"
+        },
+        {
+          "label": "Lead time",
+          "value": "25–35 days"
+        }
+      ]
+    },
+    {
+      "slug": "modular-kitchens",
+      "category": "kitchen-furniture",
+      "name": {
+        "en": "Modular kitchens",
+        "fr": "Cuisines modulaires",
+        "tr": "Modüler mutfaklar",
+        "ar": "مطابخ معيارية"
+      },
+      "summary": {
+        "en": "Lacquer, acrylic and wood-veneer kitchens made to your plans.",
+        "fr": "Cuisines laquées, acryliques ou placage bois, sur plans.",
+        "tr": "Planınıza göre lake, akrilik ve ahşap kaplama mutfaklar.",
+        "ar": "مطابخ لكر وأكريليك وقشرة خشب حسب مخططاتكم."
+      },
+      "moq": "Per project"
+    },
+    {
+      "slug": "executive-office-furniture",
+      "category": "office-furniture",
+      "name": {
+        "en": "Executive & open-space office furniture",
+        "fr": "Mobilier de bureau direction & open-space",
+        "tr": "Makam ve açık ofis mobilyaları",
+        "ar": "أثاث مكاتب تنفيذية ومفتوحة"
+      },
+      "summary": {
+        "en": "Desks, meeting tables, storage and ergonomic seating for complete office fit-outs.",
+        "fr": "Bureaux, tables de réunion, rangements et sièges ergonomiques pour aménagements complets.",
+        "tr": "Komple ofis donanımı için masalar, toplantı masaları, dolaplar ve ergonomik koltuklar.",
+        "ar": "مكاتب وطاولات اجتماعات ووحدات تخزين ومقاعد مريحة لتجهيز المكاتب بالكامل."
+      },
+      "moq": "Per project"
+    },
+    {
+      "slug": "machine-made-rugs",
+      "category": "rugs-carpets",
+      "name": {
+        "en": "Machine-made rugs",
+        "fr": "Tapis tissés machine",
+        "tr": "Makine halıları",
+        "ar": "سجاد آلي"
+      },
+      "summary": {
+        "en": "Polypropylene, polyester and acrylic rugs from Gaziantep mills, all sizes.",
+        "fr": "Tapis polypropylène, polyester et acrylique des tissages de Gaziantep, toutes tailles.",
+        "tr": "Gaziantep fabrikalarından her ölçüde polipropilen, polyester ve akrilik halılar.",
+        "ar": "سجاد بولي بروبيلين وبوليستر وأكريليك من مصانع غازي عنتاب بكل المقاسات."
+      },
+      "moq": "1 x 40ft"
+    },
+    {
+      "slug": "marble-and-porcelain-tiles",
+      "category": "marbles-tiles",
+      "featured": true,
+      "name": {
+        "en": "Marble & porcelain tiles",
+        "fr": "Marbre & grès cérame",
+        "tr": "Mermer ve porselen karo",
+        "ar": "رخام وبلاط بورسلين"
+      },
+      "summary": {
+        "en": "Natural Turkish marble (slabs & cut-to-size) and large-format porcelain tiles.",
+        "fr": "Marbre naturel turc (tranches et débités) et grès cérame grand format.",
+        "tr": "Doğal Türk mermeri (plaka ve ebatlı) ve büyük ebat porselen karolar.",
+        "ar": "رخام تركي طبيعي (ألواح ومقاسات) وبلاط بورسلين كبير الحجم."
+      },
+      "moq": "1 x 20ft"
+    },
+    {
+      "slug": "sanitary-ware",
+      "category": "bathrooms",
+      "name": {
+        "en": "Sanitary ware & bathroom sets",
+        "fr": "Sanitaires & ensembles salle de bain",
+        "tr": "Vitrifiye ve banyo setleri",
+        "ar": "أدوات صحية وأطقم حمامات"
+      },
+      "summary": {
+        "en": "Toilets, basins, shower trays, faucets and bathroom furniture.",
+        "fr": "WC, vasques, receveurs, robinetterie et meubles de salle de bain.",
+        "tr": "Klozet, lavabo, duş teknesi, batarya ve banyo mobilyası.",
+        "ar": "مراحيض وأحواض وقواعد دش وخلاطات وأثاث حمامات."
+      },
+      "moq": "Mixed container"
+    },
+    {
+      "slug": "steel-security-doors",
+      "category": "doors",
+      "featured": true,
+      "name": {
+        "en": "Steel security doors",
+        "fr": "Portes blindées",
+        "tr": "Çelik kapılar",
+        "ar": "أبواب فولاذية أمنية"
+      },
+      "summary": {
+        "en": "Security, fire-rated and decorative steel doors with multi-point locking.",
+        "fr": "Portes de sécurité, coupe-feu et décoratives à fermeture multipoints.",
+        "tr": "Çok noktalı kilitli güvenlik, yangın ve dekoratif çelik kapılar.",
+        "ar": "أبواب أمنية ومقاومة للحريق وزخرفية بأقفال متعددة النقاط."
+      },
+      "moq": "50 units"
+    },
+    {
+      "slug": "crystal-chandeliers",
+      "category": "chandeliers",
+      "name": {
+        "en": "Crystal chandeliers",
+        "fr": "Lustres en cristal",
+        "tr": "Kristal avizeler",
+        "ar": "ثريات كريستال"
+      },
+      "summary": {
+        "en": "Classic and modern chandeliers for residences, hotels and mosques.",
+        "fr": "Lustres classiques et modernes pour résidences, hôtels et mosquées.",
+        "tr": "Konut, otel ve camiler için klasik ve modern avizeler.",
+        "ar": "ثريات كلاسيكية وحديثة للمساكن والفنادق والمساجد."
+      },
+      "moq": "Per project"
+    },
+    {
+      "slug": "decorative-wall-lamps",
+      "category": "wall-lamps",
+      "name": {
+        "en": "Decorative wall lamps",
+        "fr": "Appliques décoratives",
+        "tr": "Dekoratif aplikler",
+        "ar": "إضاءات جدارية زخرفية"
+      },
+      "summary": {
+        "en": "Indoor and outdoor wall lighting in brass, glass and aluminium.",
+        "fr": "Appliques intérieures et extérieures en laiton, verre et aluminium.",
+        "tr": "Pirinç, cam ve alüminyum iç ve dış mekan aplikleri.",
+        "ar": "إضاءة جدارية داخلية وخارجية من النحاس والزجاج والألمنيوم."
+      },
+      "moq": "100 units"
+    },
+    {
+      "slug": "automatic-brick-machine",
+      "category": "bricks-machines",
+      "featured": true,
+      "name": {
+        "en": "Automatic brick & block machines",
+        "fr": "Machines automatiques à briques & parpaings",
+        "tr": "Otomatik tuğla ve briket makineleri",
+        "ar": "آلات أوتوماتيكية للطوب والبلوك"
+      },
+      "summary": {
+        "en": "Hydraulic vibro-press lines for hollow blocks, pavers and curbs — installation and training included.",
+        "fr": "Lignes de vibro-presse hydraulique pour parpaings, pavés et bordures — installation et formation incluses.",
+        "tr": "Briket, parke ve bordür için hidrolik vibro-pres hatları — kurulum ve eğitim dahil.",
+        "ar": "خطوط ضغط هيدروليكي اهتزازي للبلوك والبلاط والأرصفة — مع التركيب والتدريب."
+      },
+      "moq": "1 line"
+    },
+    {
+      "slug": "tractors-and-implements",
+      "category": "agricultural-machines",
+      "name": {
+        "en": "Tractors & implements",
+        "fr": "Tracteurs & outils agricoles",
+        "tr": "Traktör ve ekipmanları",
+        "ar": "جرارات وملحقاتها"
+      },
+      "summary": {
+        "en": "Ploughs, seeders, sprayers, balers and irrigation equipment.",
+        "fr": "Charrues, semoirs, pulvérisateurs, presses et irrigation.",
+        "tr": "Pulluk, mibzer, ilaçlama, balya ve sulama ekipmanları.",
+        "ar": "محاريث وبذّارات ورشّاشات ومكابس وأنظمة ري."
+      },
+      "moq": "1 unit"
+    },
+    {
+      "slug": "poultry-incubators",
+      "category": "incubators-hatchers",
+      "name": {
+        "en": "Poultry incubators & hatchers",
+        "fr": "Couveuses & éclosoirs avicoles",
+        "tr": "Kanatlı kuluçka makineleri",
+        "ar": "حاضنات ومفرخات الدواجن"
+      },
+      "summary": {
+        "en": "Fully automatic incubators from 500 to 100,000 eggs.",
+        "fr": "Couveuses entièrement automatiques de 500 à 100 000 œufs.",
+        "tr": "500 ile 100.000 yumurta arası tam otomatik kuluçka makineleri.",
+        "ar": "حاضنات أوتوماتيكية بالكامل من 500 إلى 100,000 بيضة."
+      },
+      "moq": "1 unit"
+    },
+    {
+      "slug": "turkish-food-products",
+      "category": "foods-beverages",
+      "name": {
+        "en": "Turkish food products",
+        "fr": "Produits alimentaires turcs",
+        "tr": "Türk gıda ürünleri",
+        "ar": "منتجات غذائية تركية"
+      },
+      "summary": {
+        "en": "Pasta, flour, sunflower oil, confectionery, dried fruits and beverages.",
+        "fr": "Pâtes, farine, huile de tournesol, confiserie, fruits secs et boissons.",
+        "tr": "Makarna, un, ayçiçek yağı, şekerleme, kuru meyve ve içecekler.",
+        "ar": "معكرونة ودقيق وزيت دوار الشمس وحلويات وفواكه مجففة ومشروبات."
+      },
+      "moq": "1 x 20ft"
+    },
+    {
+      "slug": "hospital-beds-and-monitors",
+      "category": "medical-equipment",
+      "name": {
+        "en": "Hospital beds & patient monitors",
+        "fr": "Lits médicalisés & moniteurs",
+        "tr": "Hasta yatakları ve monitörler",
+        "ar": "أسرّة المستشفيات وأجهزة المراقبة"
+      },
+      "summary": {
+        "en": "Electric ICU beds, stretchers, monitors and ward furniture (CE).",
+        "fr": "Lits électriques de réanimation, brancards, moniteurs et mobilier de service (CE).",
+        "tr": "Elektrikli yoğun bakım yatakları, sedyeler, monitörler ve servis mobilyası (CE).",
+        "ar": "أسرّة عناية مركزة كهربائية ونقالات وأجهزة مراقبة وأثاث أجنحة (CE)."
+      },
+      "moq": "Per project"
+    }
+  ],
+  "stats": [
+    {
+      "value": "3",
+      "label": {
+        "en": "continents bridged from Istanbul",
+        "fr": "continents reliés depuis Istanbul",
+        "tr": "kıta İstanbul'dan bağlanır",
+        "ar": "قارات مترابطة من إسطنبول"
+      }
+    },
+    {
+      "value": "4",
+      "label": {
+        "en": "transport modes: sea, air, road, multimodal",
+        "fr": "modes : mer, air, route, multimodal",
+        "tr": "taşıma modu: deniz, hava, kara, çok modlu",
+        "ar": "وسائط نقل: بحر، جو، بر، متعدد"
+      }
+    },
+    {
+      "value": "7",
+      "label": {
+        "en": "product sectors",
+        "fr": "secteurs de produits",
+        "tr": "ürün sektörü",
+        "ar": "قطاعات منتجات"
+      }
+    },
+    {
+      "value": "24/7",
+      "label": {
+        "en": "shipment follow-up",
+        "fr": "suivi des expéditions",
+        "tr": "sevkiyat takibi",
+        "ar": "متابعة الشحنات"
+      }
+    }
+  ]
+}

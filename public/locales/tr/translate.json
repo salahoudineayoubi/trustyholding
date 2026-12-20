@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Ana sayfa",
+    "services": "Hizmetler",
+    "freight": "Taşımacılık",
+    "products": "Ürünler",
+    "about": "Hakkımızda",
+    "contact": "İletişim"
+  },
+  "cta": {
+    "whatsapp": "WhatsApp'tan yazın",
+    "whatsappShort": "WhatsApp",
+    "explore": "Hizmetlerimizi keşfedin",
+    "learnMore": "Daha fazla",
+    "freightQuote": "Navlun teklifi alın",
+    "allProducts": "Tüm ürünler",
+    "quoteThis": "Teklif alın",
+    "askPrice": "Fiyatı WhatsApp'tan sorun",
+    "sourcing": "Tedarik talebinizi gönderin",
+    "band": {
+      "title": "İşinizi birlikte ileri taşıyalım.",
+      "text": "Neye ihtiyacınız olduğunu söyleyin: bir ürün, bir tedarikçi ya da bir sevkiyat. Ekibimiz WhatsApp'tan genellikle bir saat içinde yanıt verir.",
+      "or": "ya da arayın"
+    }
+  },
+  "whatsapp": {
+    "default": "Merhaba Trusty Holding, bilgi almak istiyorum.",
+    "bubble": "Merhaba 👋 İthalat veya sevkiyatınızda nasıl yardımcı olabiliriz?",
+    "freight": "Merhaba Trusty Holding, navlun teklifi istiyorum.\nÇıkış: \nVarış: \nYük: \nAğırlık / hacim: ",
+    "freightMode": "Merhaba Trusty Holding, {{mode}} için teklif istiyorum.",
+    "service": "Merhaba Trusty Holding, {{service}} hizmetinizle ilgileniyorum.",
+    "product": "Merhaba Trusty Holding, şu ürün için fiyat almak istiyorum: {{product}}.",
+    "sourcing": "Merhaba Trusty Holding, Türkiye'den bir ürün arıyorum: "
+  },
+  "home": {
+    "hero": {
+      "badge": "İstanbul · Tedarik ve uluslararası taşımacılık",
+      "title1": "Güvenilir köprünüz",
+      "title2": "Türkiye ticaretine.",
+      "subtitle": "Türkiye'nin önde gelen üreticilerinden tedarik ediyor, yüklerinizi deniz, hava ve karayoluyla taşıyoruz — mühürlü, beyanlı ve kapınıza kadar takipli."
+    },
+    "divisions": {
+      "eyebrow": "Ne yapıyoruz",
+      "title": "Fabrikadan deponuza tek bir ortak.",
+      "intro": "Ticaret, lojistik ve projeler tek çatı altında: tek ekip, tek sözleşme, tek muhatap."
+    },
+    "freight": {
+      "eyebrow": "Uluslararası taşımacılık",
+      "title": "Türkiye üç kıtayı birleştirir. Rotalarımız da öyle.",
+      "intro": "Taşıma işleri organizatörü olarak yükünüzü herhangi bir Türk fabrikasından Afrika, Avrupa, Orta Doğu ve ötesine rezerve ediyor, konsolide ediyor ve takip ediyoruz.",
+      "list": {
+        "fcl": "Komple konteyner 20' / 40' / HC",
+        "lcl": "Parsiyel (LCL) konsolidasyon",
+        "air": "Ekspres ve konsolide hava kargo",
+        "road": "TIR ile komple ve parsiyel kara",
+        "customs": "İhracat gümrüğü ve belgeler",
+        "insurance": "Talep üzerine yük sigortası"
+      }
+    },
+    "process": {
+      "eyebrow": "Nasıl çalışır",
+      "title": "Bir WhatsApp mesajından teslimata.",
+      "intro": "Basit ve şeffaf bir süreç: siparişinizin ve paranızın nerede olduğunu her zaman bilirsiniz.",
+      "steps": {
+        "1": {
+          "title": "İhtiyacınızı söyleyin",
+          "text": "WhatsApp'tan mesaj, fotoğraf veya teknik föy gönderin — Türkçe, İngilizce, Fransızca veya Arapça."
+        },
+        "2": {
+          "title": "Tedarik ve teklif",
+          "text": "Doğrulanmış fabrikaları seçer, pazarlık eder ve net bir varış maliyeti teklifi göndeririz."
+        },
+        "3": {
+          "title": "Kalite kontrol ve mühür",
+          "text": "Denetler, tartar ve yüklemeyi gözetir, ardından konteynerinizi kendi mührümüzle mühürleriz."
+        },
+        "4": {
+          "title": "Sevkiyat ve takip",
+          "text": "Gümrük, navlun ve belgeler bizden; teslimata kadar her aşamada bilgilendirilirsiniz."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Türkiye'de üretildi",
+      "title": "Her hafta ihraç ettiğimiz ürünler.",
+      "intro": "Mobilya, yapı malzemeleri, aydınlatma, makine, tarım ve gıda — en iyi tanıdığımız üreticilerden."
+    },
+    "why": {
+      "eyebrow": "Neden Trusty Holding",
+      "title": "Güven anahtardır.",
+      "intro": "Türkiye'nin en büyük üretim ve sanayi şirketleriyle çalışıyoruz; hizmet kalitemizin garantisi budur.",
+      "continents": "kıta İstanbul ofisimizden bağlanır.",
+      "items": {
+        "customs": {
+          "title": "Doğru gümrük beyannameleri",
+          "text": "Uyumlu kalmanızı sağlayan verimli ve doğru beyannameler."
+        },
+        "sealed": {
+          "title": "Güvenli ve dokunulmamış teslimat",
+          "text": "Yükünüzü yüklemede kendimiz mühürleriz; varış noktasına dokunulmadan ulaşır."
+        },
+        "industry": {
+          "title": "Türkiye'nin en büyük üreticileri",
+          "text": "Önde gelen fabrikalarla doğrudan ilişki: daha iyi fiyat, güvenilir kalite."
+        },
+        "reports": {
+          "title": "Sevkiyat raporları",
+          "text": "Fotoğraflar, belgeler ve durum bilgileri: ihtiyacınız olan bilgi elinizin altında."
+        }
+      }
+    }
+  },
+  "service": {
+    "aside": {
+      "title": "Bir uzmanla konuşun",
+      "text": "Projenizi WhatsApp'tan anlatın, ekibimizden net bir yanıt alın."
+    },
+    "others": "Diğer hizmetlerimiz"
+  },
+  "freight": {
+    "title": "Türkiye'den uluslararası taşımacılık",
+    "subtitle": "Deniz, hava ve kara taşımacılığı, gümrük ve belgeler: tüm tedarik zinciriniz için tek bir taşıma organizatörü.",
+    "modes": {
+      "eyebrow": "Taşıma modları",
+      "title": "Her yük için doğru taşıma modu.",
+      "SEA": "Deniz yolu",
+      "AIR": "Hava kargo",
+      "ROAD": "Kara yolu",
+      "MULTIMODAL": "Çok modlu ve projeler"
+    },
+    "details": {
+      "SEA": "Ambarlı, Mersin, İzmir ve Gemlik'ten Batı ve Kuzey Afrika, Körfez, Avrupa ve Amerika'ya FCL 20', 40' ve HC, LCL parsiyel, frigorifik ve proje yükleri.",
+      "AIR": "Dünyanın en bağlantılı kargo merkezlerinden İstanbul Havalimanı üzerinden acil ve değerli yükler. Ekspres, konsolide ve charter çözümler.",
+      "ROAD": "TIR kapsamında Avrupa, Balkanlar, Kafkasya, Irak ve Körfez'e tenteli, mega ve frigorifik dorselerle komple ve parsiyel taşıma.",
+      "MULTIMODAL": "Deniz-kara ve deniz-hava kombinasyonları, üretim hatları ve ağır makineler: rotayı, kaldırmayı ve izinleri uçtan uca planlarız."
+    },
+    "extras": {
+      "eyebrow": "Taşımanın ötesinde",
+      "title": "Sevkiyatla ilgili her şey bizde.",
+      "intro": "Belgeler, kontroller ve depolama: sevkiyatların genellikle aksadığı yerler. Tam da bu noktalarda en titiz olduğumuz yerler.",
+      "customs": {
+        "title": "Gümrük ve belgeler",
+        "text": "İhracat beyannamesi, menşe şahadetnamesi, EUR.1 / ATR, konşimento, AWB, CMR."
+      },
+      "sealing": {
+        "title": "Denetim ve mühür",
+        "text": "Yükleme ekibimizce gözetilir, tartılır ve mühürlenir."
+      },
+      "warehouse": {
+        "title": "Konsolidasyon deposu",
+        "text": "Birden fazla tedarikçinin siparişini tek konteynerde birleştirin."
+      },
+      "ports": {
+        "title": "Tüm Türk çıkış kapıları",
+        "text": "Limanlar, İstanbul Havalimanı ve kara sınır kapıları."
+      }
+    },
+    "ports": {
+      "eyebrow": "Çıkış noktaları",
+      "title": "Türkiye'nin tüm büyük çıkış kapılarından gönderiyoruz."
+    },
+    "cta": {
+      "title": "Navlun mu lazım? Rotanızı gönderin."
+    }
+  },
+  "products": {
+    "title": "Türkiye'den ürünler",
+    "subtitle": "Tedarik edip ihraç ettiklerimizden bir seçki. Ürününüz yok mu? Sizin için buluruz.",
+    "all": "Tümü",
+    "featured": "Popüler",
+    "origin": "Türkiye üretimi",
+    "more": "Fiyatlar miktara, özelliklere ve varış noktasına göre değişir; 24 saat içinde teklif için WhatsApp'tan yazın.",
+    "cta": {
+      "title": "Belirli bir ürün mü arıyorsunuz?",
+      "text": "Bir fotoğraf ya da referans gönderin: üreticiyi bulur, pazarlık eder ve göndeririz."
+    }
+  },
+  "about": {
+    "title": "Güven üzerine kurulu bir Türk ticaret ve lojistik şirketi.",
+    "subtitle": "İstanbul'dan uluslararası alıcıları Türk sanayisiyle buluşturuyor ve teslim ediyoruz.",
+    "story": {
+      "eyebrow": "Biz kimiz",
+      "title": "Uluslararası ticaret, danışmanlık ve taşımacılık.",
+      "p1": "Trusty Holding, uluslararası ticaret ve iş danışmanlığında — deniz ve hava taşımacılığında olduğu kadar ithalat/ihracatta da — bölgenin önde gelen şirketlerinden biri olmayı hedefler.",
+      "p2": "Daha verimli ekipman ve daha düşük işletme maliyetleri sağlayan yenilik politikamız bizi saygın bir ortak yaptı. Karşılıklı ve uzun vadeli iş birliği umuduyla tüm taleplerinizi bekliyoruz."
+    },
+    "pillars": {
+      "eyebrow": "Misyon · Vizyon · Değerler",
+      "title": "Bizi harekete geçiren.",
+      "mission": {
+        "title": "Misyonumuz",
+        "text": "Müşterilerimizin ihtiyaçlarına yenilikçi çözümler sunan dinamik bir organizasyonuz. Bu gelişim kültürü ekibimizi her talebe yüksek kaliteli çözümler bulmaya yönlendirir."
+      },
+      "vision": {
+        "title": "Vizyonumuz",
+        "text": "Önceliğimiz müşterilerimize değer katmak ve yüksek kaliteli hizmet sunmaktır. Kaliteden ödün vermez, her ayrıntıya özen gösteririz."
+      },
+      "values": {
+        "title": "Değerlerimiz",
+        "text": "Ağımızı ve dijital araçları müşterilerimize hızla hizmet etmek için kullanırız. 21. yüzyılda ticaret yalnızca mal taşımak değil, daha iyi bilgi ve hizmet taşımaktır."
+      }
+    }
+  },
+  "contact": {
+    "title": "Konuşalım.",
+    "subtitle": "Bize ulaşmanın en hızlı yolu WhatsApp. İstanbul ekibimiz Türkçe, İngilizce, Fransızca ve Arapça yanıt verir.",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "address": "Ofis",
+    "hours": "Çalışma saatleri",
+    "wa": {
+      "title": "Bize WhatsApp'tan yazın",
+      "text": "Ürün, fiyat, navlun, belgeler: her şeyi sorun, hızla yanıtlıyoruz."
+    }
+  },
+  "footer": {
+    "about": "İstanbul ofisimizden uluslararası ticaret, Türkiye'den tedarik ve deniz, hava, kara taşımacılığı.",
+    "company": "Şirket",
+    "contact": "İletişim",
+    "rights": "Tüm hakları saklıdır",
+    "tagline": "Güven anahtardır."
+  },
+  "seo": {
+    "defaultTitle": "Türkiye'den uluslararası ticaret ve taşımacılık",
+    "defaultDescription": "Trusty Holding, Türkiye'nin önde gelen üreticilerinden ürün tedarik eder ve deniz, hava ve karayoluyla gönderir. İstanbul'da taşıma işleri organizatörü — mobilya, yapı malzemeleri, makine, gıda."
+  },
+  "notFound": {
+    "title": "Bu sayfa rotasından çıktı.",
+    "back": "Ana sayfaya dön"
+  }
+}

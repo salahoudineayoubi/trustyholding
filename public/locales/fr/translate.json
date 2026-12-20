@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "freight": "Transit & fret",
+    "products": "Produits",
+    "about": "À propos",
+    "contact": "Contact"
+  },
+  "cta": {
+    "whatsapp": "Écrivez-nous sur WhatsApp",
+    "whatsappShort": "WhatsApp",
+    "explore": "Découvrir nos services",
+    "learnMore": "En savoir plus",
+    "freightQuote": "Demander un devis transport",
+    "allProducts": "Tous les produits",
+    "quoteThis": "Demander un devis",
+    "askPrice": "Demander le prix sur WhatsApp",
+    "sourcing": "Envoyez votre demande de sourcing",
+    "band": {
+      "title": "Faisons avancer votre business.",
+      "text": "Dites-nous ce dont vous avez besoin : un produit, un fournisseur ou une expédition. Notre équipe répond sur WhatsApp, généralement en moins d'une heure.",
+      "or": "ou appelez le"
+    }
+  },
+  "whatsapp": {
+    "default": "Bonjour Trusty Holding, je souhaiterais avoir des informations.",
+    "bubble": "Bonjour 👋 Comment pouvons-nous vous aider pour votre import ou votre expédition ?",
+    "freight": "Bonjour Trusty Holding, j'ai besoin d'un devis de transport.\nDépart : \nDestination : \nMarchandise : \nPoids / volume : ",
+    "freightMode": "Bonjour Trusty Holding, j'ai besoin d'un devis pour : {{mode}}.",
+    "service": "Bonjour Trusty Holding, je suis intéressé(e) par votre service : {{service}}.",
+    "product": "Bonjour Trusty Holding, je souhaiterais un prix pour : {{product}}.",
+    "sourcing": "Bonjour Trusty Holding, je recherche un produit en Turquie : "
+  },
+  "home": {
+    "hero": {
+      "badge": "Istanbul · Sourcing & transit international",
+      "title1": "Votre pont de confiance",
+      "title2": "vers le commerce turc.",
+      "subtitle": "Nous sélectionnons les meilleurs fabricants turcs et acheminons vos marchandises par mer, air et route — scellées, déclarées et suivies jusqu'à votre porte."
+    },
+    "divisions": {
+      "eyebrow": "Nos métiers",
+      "title": "Un seul partenaire, de l'usine à votre entrepôt.",
+      "intro": "Commerce, logistique et projets sous un même toit : une seule équipe, un seul contrat, un seul interlocuteur."
+    },
+    "freight": {
+      "eyebrow": "Transit international",
+      "title": "La Turquie est à cheval sur trois continents. Nos routes aussi.",
+      "intro": "En tant que transitaire, nous réservons, groupons et suivons vos marchandises depuis n'importe quelle usine turque vers l'Afrique, l'Europe, le Moyen-Orient et au-delà.",
+      "list": {
+        "fcl": "Conteneurs complets 20' / 40' / HC",
+        "lcl": "Groupage maritime (LCL)",
+        "air": "Fret aérien express & groupé",
+        "road": "Camions complets & groupage (TIR)",
+        "customs": "Douane export & documents",
+        "insurance": "Assurance marchandise sur demande"
+      }
+    },
+    "process": {
+      "eyebrow": "Comment ça marche",
+      "title": "D'un message WhatsApp à la livraison.",
+      "intro": "Un processus simple et transparent : vous savez toujours où en sont votre commande et votre argent.",
+      "steps": {
+        "1": {
+          "title": "Dites-nous ce qu'il vous faut",
+          "text": "Envoyez un message, une photo ou une fiche technique sur WhatsApp, en français, anglais, turc ou arabe."
+        },
+        "2": {
+          "title": "Sourcing & devis",
+          "text": "Nous sélectionnons des usines vérifiées, négocions et vous envoyons un devis clair, rendu destination."
+        },
+        "3": {
+          "title": "Contrôle & scellé",
+          "text": "Nous inspectons, pesons et supervisons le chargement, puis scellons votre conteneur avec notre propre scellé."
+        },
+        "4": {
+          "title": "Expédition & suivi",
+          "text": "Douane, fret et documents gérés ; vous êtes informé à chaque étape jusqu'à la livraison."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Made in Türkiye",
+      "title": "Les produits que nous exportons chaque semaine.",
+      "intro": "Mobilier, matériaux, luminaires, machines, agriculture et agroalimentaire, auprès des fabricants que nous connaissons le mieux."
+    },
+    "why": {
+      "eyebrow": "Pourquoi Trusty Holding",
+      "title": "La confiance est la clé.",
+      "intro": "Nous travaillons avec les plus grands groupes industriels de Turquie : c'est la garantie de la qualité de nos services.",
+      "continents": "continents reliés depuis notre bureau d'Istanbul.",
+      "items": {
+        "customs": {
+          "title": "Déclarations douanières exactes",
+          "text": "Des déclarations efficaces et exactes pour rester conforme, en toute sérénité."
+        },
+        "sealed": {
+          "title": "Livraison sûre et intacte",
+          "text": "Nous scellons nous-mêmes vos marchandises au chargement : elles arrivent intactes à destination."
+        },
+        "industry": {
+          "title": "Les plus grands industriels turcs",
+          "text": "Des relations directes avec les meilleures usines : de meilleurs prix, une qualité fiable."
+        },
+        "reports": {
+          "title": "Rapports sur vos expéditions",
+          "text": "Photos, documents et statuts : l'information utile, à portée de main."
+        }
+      }
+    }
+  },
+  "service": {
+    "aside": {
+      "title": "Parlez à un spécialiste",
+      "text": "Décrivez votre projet sur WhatsApp et obtenez une réponse claire de notre équipe."
+    },
+    "others": "Nos autres services"
+  },
+  "freight": {
+    "title": "Transit international depuis la Turquie",
+    "subtitle": "Fret maritime, aérien et routier, douane et documentation : un seul transitaire pour toute votre chaîne.",
+    "modes": {
+      "eyebrow": "Modes de transport",
+      "title": "Le bon mode pour chaque marchandise.",
+      "SEA": "Fret maritime",
+      "AIR": "Fret aérien",
+      "ROAD": "Transport routier",
+      "MULTIMODAL": "Multimodal & projets"
+    },
+    "details": {
+      "SEA": "FCL 20', 40' et High Cube, groupage LCL, reefer et hors-gabarit depuis Ambarlı, Mersin, İzmir et Gemlik, vers l'Afrique de l'Ouest et du Nord, le Golfe, l'Europe et les Amériques.",
+      "AIR": "Marchandises urgentes ou de valeur via l'aéroport d'Istanbul, l'un des hubs cargo les mieux connectés au monde. Express, groupage et affrètement.",
+      "ROAD": "Camions complets et groupage vers l'Europe, les Balkans, le Caucase, l'Irak et le Golfe sous carnet TIR : bâchés, méga et frigorifiques.",
+      "MULTIMODAL": "Combinaisons mer-route et mer-air, lignes de production et machines lourdes : nous planifions itinéraire, levage et autorisations de bout en bout."
+    },
+    "extras": {
+      "eyebrow": "Au-delà du transport",
+      "title": "Tout ce qui entoure l'expédition, pris en charge.",
+      "intro": "Documents, contrôles et stockage : c'est là que les expéditions dérapent. C'est précisément là que nous sommes les plus rigoureux.",
+      "customs": {
+        "title": "Douane & documents",
+        "text": "Déclaration export, certificat d'origine, EUR.1 / ATR, B/L, LTA, CMR."
+      },
+      "sealing": {
+        "title": "Contrôle & scellé",
+        "text": "Chargement supervisé, pesé et scellé par notre équipe."
+      },
+      "warehouse": {
+        "title": "Entrepôt de groupage",
+        "text": "Regroupez les commandes de plusieurs fournisseurs dans un seul conteneur."
+      },
+      "ports": {
+        "title": "Tous les points de sortie turcs",
+        "text": "Ports maritimes, aéroport d'Istanbul et frontières terrestres."
+      }
+    },
+    "ports": {
+      "eyebrow": "Points de départ",
+      "title": "Nous expédions depuis tous les grands points de sortie turcs."
+    },
+    "cta": {
+      "title": "Besoin d'un tarif ? Envoyez-nous votre trajet."
+    }
+  },
+  "products": {
+    "title": "Produits de Turquie",
+    "subtitle": "Une sélection de ce que nous sourçons et exportons. Votre produit n'y est pas ? Nous le trouvons pour vous.",
+    "all": "Tous",
+    "featured": "Populaire",
+    "origin": "Fabriqué en Turquie",
+    "more": "Les prix dépendent de la quantité, des finitions et de la destination : demandez-nous un devis sur WhatsApp sous 24 h.",
+    "cta": {
+      "title": "Vous cherchez un produit précis ?",
+      "text": "Envoyez-nous une photo ou une référence : nous trouvons le fabricant, négocions et expédions."
+    }
+  },
+  "about": {
+    "title": "Une maison de négoce et de logistique turque fondée sur la confiance.",
+    "subtitle": "Depuis Istanbul, nous relions les acheteurs internationaux à l'industrie turque — et nous livrons.",
+    "story": {
+      "eyebrow": "Qui sommes-nous",
+      "title": "Commerce international, conseil et transit.",
+      "p1": "Trusty Holding ambitionne de devenir l'une des entreprises régionales de référence dans le commerce international et le conseil — en transit maritime et aérien comme en import/export.",
+      "p2": "Notre politique d'innovation — des équipements plus efficaces, des coûts maîtrisés — a fait de nous un partenaire reconnu. Nous accueillons toutes vos demandes, avec l'ambition de construire ensemble une relation durable."
+    },
+    "pillars": {
+      "eyebrow": "Mission · Vision · Valeurs",
+      "title": "Ce qui nous anime.",
+      "mission": {
+        "title": "Notre mission",
+        "text": "Nous sommes une organisation dynamique qui apporte des solutions innovantes aux besoins de nos clients. Cette culture de l'amélioration pousse notre équipe à trouver des réponses de qualité à chaque demande."
+      },
+      "vision": {
+        "title": "Notre vision",
+        "text": "Notre priorité : créer de la valeur pour nos clients et offrir un service de haute qualité. Nous ne transigeons pas sur la qualité et soignons chaque détail."
+      },
+      "values": {
+        "title": "Nos valeurs",
+        "text": "Nous mettons notre réseau et le numérique au service de la réactivité. Au XXIe siècle, le commerce, ce n'est pas seulement transporter des marchandises : c'est transmettre une meilleure information et un meilleur service."
+      }
+    }
+  },
+  "contact": {
+    "title": "Parlons-en.",
+    "subtitle": "Le plus rapide est WhatsApp. Notre équipe d'Istanbul répond en français, anglais, turc et arabe.",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "address": "Bureau",
+    "hours": "Horaires",
+    "wa": {
+      "title": "Écrivez-nous sur WhatsApp",
+      "text": "Produits, prix, tarifs de transport, documents : posez vos questions, nous répondons vite."
+    }
+  },
+  "footer": {
+    "about": "Commerce international, sourcing en Turquie et transit maritime, aérien et routier, depuis notre bureau d'Istanbul.",
+    "company": "Entreprise",
+    "contact": "Contact",
+    "rights": "Tous droits réservés",
+    "tagline": "La confiance est la clé."
+  },
+  "seo": {
+    "defaultTitle": "Commerce international & transit depuis la Turquie",
+    "defaultDescription": "Trusty Holding source les produits auprès des meilleurs fabricants turcs et les expédie par mer, air et route. Transitaire à Istanbul — mobilier, matériaux de construction, machines, agroalimentaire."
+  },
+  "notFound": {
+    "title": "Cette page a quitté sa route.",
+    "back": "Retour à l'accueil"
+  }
+}

@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tailwind preflight is off (MUI owns the reset): restore what border utilities need. */
+*, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #e2e8f0; }
+button { font: inherit; }
+h1, h2, h3, h4, p { margin-top: 0; }
+
+:root { --header-h: 84px; }
+html { scroll-behavior: smooth; }
+body { font-family: Inter, "Noto Kufi Arabic", system-ui, sans-serif; color: #0B2440; background: #fff; -webkit-font-smoothing: antialiased; }
+[dir="rtl"] body, [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { font-family: "Noto Kufi Arabic", Sora, sans-serif !important; letter-spacing: 0 !important; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+::selection { background: #1FA5C8; color: #fff; }
+
+.container-site { width: 100%; max-width: 1280px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
+@media (min-width: 768px) { .container-site { padding-left: 32px; padding-right: 32px; } }
+
+/* Fine grid pattern used as a fallback when no image is set yet */
+.bg-grid { background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: 48px 48px; }
+.bg-ocean { background: radial-gradient(1200px 600px at 80% -10%, rgba(31,165,200,.35), transparent 60%), radial-gradient(900px 500px at -10% 110%, rgba(201,164,92,.18), transparent 60%), linear-gradient(160deg, #07182B 0%, #0B2440 55%, #123358 100%); }
+.text-balance { text-wrap: balance; }
+.rich-text p { margin: 0 0 1em; line-height: 1.8; }
+.rich-text h2, .rich-text h3 { font-family: Sora, sans-serif; margin: 1.6em 0 .6em; }
+.rich-text ul { padding-inline-start: 1.2em; line-height: 1.8; }

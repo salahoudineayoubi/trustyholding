@@ -1,0 +1,231 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "freight": "Freight forwarding",
+    "products": "Products",
+    "about": "About us",
+    "contact": "Contact"
+  },
+  "cta": {
+    "whatsapp": "Chat with us on WhatsApp",
+    "whatsappShort": "WhatsApp us",
+    "explore": "Explore our services",
+    "learnMore": "Learn more",
+    "freightQuote": "Get a freight quote",
+    "allProducts": "All products",
+    "quoteThis": "Get a quote",
+    "askPrice": "Ask for price on WhatsApp",
+    "sourcing": "Send us your sourcing request",
+    "band": {
+      "title": "Let's move your business forward.",
+      "text": "Tell us what you need — a product, a supplier or a shipment. Our team answers on WhatsApp, usually within the hour.",
+      "or": "or call"
+    }
+  },
+  "whatsapp": {
+    "default": "Hello Trusty Holding, I would like some information.",
+    "bubble": "Hello 👋 How can we help you with your import or shipment?",
+    "freight": "Hello Trusty Holding, I need a freight quote.\nFrom: \nTo: \nGoods: \nWeight / volume: ",
+    "freightMode": "Hello Trusty Holding, I need a quote for {{mode}}.",
+    "service": "Hello Trusty Holding, I am interested in your service: {{service}}.",
+    "product": "Hello Trusty Holding, I would like a price for: {{product}}.",
+    "sourcing": "Hello Trusty Holding, I am looking for a product from Türkiye: "
+  },
+  "home": {
+    "hero": {
+      "badge": "Istanbul · Sourcing & freight forwarding",
+      "title1": "Your trusted bridge",
+      "title2": "to Türkiye's trade.",
+      "subtitle": "We source from Türkiye's leading manufacturers and move your goods by sea, air and road — sealed, declared and followed to your door."
+    },
+    "divisions": {
+      "eyebrow": "What we do",
+      "title": "One partner, from the factory floor to your warehouse.",
+      "intro": "Trade, logistics and projects under one roof — so you deal with one team, one contract and one point of contact."
+    },
+    "freight": {
+      "eyebrow": "Freight forwarding",
+      "title": "Türkiye straddles three continents. So do our routes.",
+      "intro": "As a freight forwarder, we book, consolidate and follow your cargo from any Turkish factory to Africa, Europe, the Middle East and beyond.",
+      "list": {
+        "fcl": "Full containers 20' / 40' / HC",
+        "lcl": "Groupage (LCL) consolidation",
+        "air": "Express & consolidated air cargo",
+        "road": "Trucking FTL / LTL with TIR",
+        "customs": "Export customs & documents",
+        "insurance": "Cargo insurance on request"
+      }
+    },
+    "process": {
+      "eyebrow": "How it works",
+      "title": "From a WhatsApp message to delivery.",
+      "intro": "A simple, transparent process — you always know where your order and your money are.",
+      "steps": {
+        "1": {
+          "title": "Tell us what you need",
+          "text": "Send a message, a photo or a spec sheet on WhatsApp — in English, French, Turkish or Arabic."
+        },
+        "2": {
+          "title": "Sourcing & quotation",
+          "text": "We shortlist vetted factories, negotiate and send you a clear landed-cost quote."
+        },
+        "3": {
+          "title": "Quality control & sealing",
+          "text": "We inspect, weigh and supervise loading, then seal your container with our own seal."
+        },
+        "4": {
+          "title": "Shipping & follow-up",
+          "text": "Customs, freight and documents handled; you receive updates at every milestone until delivery."
+        }
+      }
+    },
+    "products": {
+      "eyebrow": "Made in Türkiye",
+      "title": "Products we export every week.",
+      "intro": "Furniture, building materials, lighting, machinery, agriculture and food — from the manufacturers we know best."
+    },
+    "why": {
+      "eyebrow": "Why Trusty Holding",
+      "title": "Trust is the key.",
+      "intro": "We work with the largest manufacturing and industrial companies in Türkiye — and that is the guarantee for the quality of our services.",
+      "continents": "continents connected from our Istanbul office.",
+      "items": {
+        "customs": {
+          "title": "Accurate customs declarations",
+          "text": "Efficient, accurate declarations that keep you compliant and give you peace of mind."
+        },
+        "sealed": {
+          "title": "Safe & untouched delivery",
+          "text": "We seal your goods ourselves at loading, so they arrive untouched at final destination."
+        },
+        "industry": {
+          "title": "Türkiye's largest manufacturers",
+          "text": "Direct relationships with leading factories — better prices, reliable quality."
+        },
+        "reports": {
+          "title": "Reports on your shipments",
+          "text": "Photos, documents and status updates — the information you need, at your fingertips."
+        }
+      }
+    }
+  },
+  "service": {
+    "aside": {
+      "title": "Talk to a specialist",
+      "text": "Describe your project on WhatsApp and get a clear answer from our team."
+    },
+    "others": "Our other services"
+  },
+  "freight": {
+    "title": "Freight forwarding from Türkiye",
+    "subtitle": "Sea, air and road freight, customs and documentation — one freight forwarder for your whole supply chain.",
+    "modes": {
+      "eyebrow": "Transport modes",
+      "title": "The right mode for every cargo.",
+      "SEA": "Sea freight",
+      "AIR": "Air freight",
+      "ROAD": "Road freight",
+      "MULTIMODAL": "Multimodal & projects"
+    },
+    "details": {
+      "SEA": "FCL 20', 40' and High Cube, LCL groupage, reefer and out-of-gauge cargo from Ambarlı, Mersin, İzmir and Gemlik — to West & North Africa, the Gulf, Europe and the Americas.",
+      "AIR": "Urgent and high-value goods via Istanbul Airport, one of the world's best-connected cargo hubs. Express, consolidated and charter solutions.",
+      "ROAD": "Full and part truckloads to Europe, the Balkans, the Caucasus, Iraq and the Gulf under TIR, with tarpaulin, mega and reefer trailers.",
+      "MULTIMODAL": "Sea-road and sea-air combinations, production lines and heavy machinery: we plan the route, lifting and permits end-to-end."
+    },
+    "extras": {
+      "eyebrow": "Beyond transport",
+      "title": "Everything around the shipment, handled.",
+      "intro": "Documents, controls and storage are where shipments usually go wrong. That is exactly where we are most careful.",
+      "customs": {
+        "title": "Customs & documents",
+        "text": "Export declaration, certificate of origin, EUR.1 / ATR, B/L, AWB, CMR."
+      },
+      "sealing": {
+        "title": "Inspection & sealing",
+        "text": "Loading supervised, weighed and sealed by our team."
+      },
+      "warehouse": {
+        "title": "Consolidation warehouse",
+        "text": "Group orders from several suppliers into one container."
+      },
+      "ports": {
+        "title": "Every Turkish gateway",
+        "text": "Seaports, Istanbul Airport and land borders."
+      }
+    },
+    "ports": {
+      "eyebrow": "Departure points",
+      "title": "We ship from every major Turkish gateway."
+    },
+    "cta": {
+      "title": "Need a freight rate? Send us your route."
+    }
+  },
+  "products": {
+    "title": "Products from Türkiye",
+    "subtitle": "A selection of what we source and export. Don't see your product? We find it for you.",
+    "all": "All",
+    "featured": "Popular",
+    "origin": "Made in Türkiye",
+    "more": "Prices depend on quantity, finish and destination — ask us on WhatsApp for a quote within 24 hours.",
+    "cta": {
+      "title": "Looking for something specific?",
+      "text": "Send us a photo or a reference: we find the manufacturer, negotiate and ship it."
+    }
+  },
+  "about": {
+    "title": "A Turkish trading & logistics house built on trust.",
+    "subtitle": "From Istanbul, we connect international buyers with Türkiye's industry — and deliver.",
+    "story": {
+      "eyebrow": "Who we are",
+      "title": "International trade, consulting and freight forwarding.",
+      "p1": "Trusty Holding aims to be one of the leading regional companies in international trade and business consulting — in freight forwarding by sea and air, and in import/export.",
+      "p2": "Our policy of innovation — more effective equipment, lower operating costs — has made us a reputable partner. We welcome all your requests, hoping to build mutual, long-term business together."
+    },
+    "pillars": {
+      "eyebrow": "Mission · Vision · Values",
+      "title": "What drives us.",
+      "mission": {
+        "title": "Our mission",
+        "text": "We are a dynamic organisation applying innovative solutions to our clients' business needs. This culture of improvement drives our team to find high-quality answers to every request."
+      },
+      "vision": {
+        "title": "Our vision",
+        "text": "Our priority is to create value for our clients and offer high-quality service. We do not compromise on quality and pay attention to every detail."
+      },
+      "values": {
+        "title": "Our values",
+        "text": "We use our network and digital tools to serve clients promptly. In the 21st century, trade is not only moving goods — it is moving better information and service."
+      }
+    }
+  },
+  "contact": {
+    "title": "Let's talk.",
+    "subtitle": "The fastest way to reach us is WhatsApp. Our Istanbul team answers in English, French, Turkish and Arabic.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Office",
+    "hours": "Opening hours",
+    "wa": {
+      "title": "Message us on WhatsApp",
+      "text": "Products, prices, freight rates, documents — ask anything, we reply quickly."
+    }
+  },
+  "footer": {
+    "about": "International trade, sourcing from Türkiye and freight forwarding by sea, air and road — from our office in Istanbul.",
+    "company": "Company",
+    "contact": "Contact",
+    "rights": "All rights reserved",
+    "tagline": "Trust is the key."
+  },
+  "seo": {
+    "defaultTitle": "International trade & freight forwarding from Türkiye",
+    "defaultDescription": "Trusty Holding sources products from Türkiye's leading manufacturers and ships them by sea, air and road. Freight forwarder in Istanbul — furniture, construction materials, machinery, food."
+  },
+  "notFound": {
+    "title": "This page went off route.",
+    "back": "Back to home"
+  }
+}

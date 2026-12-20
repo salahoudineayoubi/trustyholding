@@ -1,0 +1,65 @@
+name: CI
+
+# Quality gate for trustyholding.com. Deployment itself is done by
+# DigitalOcean App Platform, which rebuilds on every push to main
+# (.do/app.yaml). This workflow tells you on GitHub, for every push and pull
+# request, whether that build is safe: types, production build, SEO output.
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Type-check
+        run: npx tsc --noEmit -p .
+
+      - name: Translations are valid JSON with the same keys
+        run: |
+          node -e '
+            const fs = require("fs");
+            const keys = (o, p = "") => Object.entries(o).flatMap(([k, v]) => typeof v === "object" ? keys(v, p + k + ".") : [p + k]);
+            const ref = keys(JSON.parse(fs.readFileSync("public/locales/en/translate.json")));
+            let bad = 0;
+            for (const l of ["fr", "tr", "ar"]) {
+              const got = new Set(keys(JSON.parse(fs.readFileSync(`public/locales/${l}/translate.json`))));
+              const missing = ref.filter((k) => !got.has(k));
+              if (missing.length) { bad++; console.error(l, "missing:", missing.join(", ")); }
+            }
+            process.exit(bad);
+          '
+
+      - name: Build
+        run: npm run build
+        env:
+          CI: "false"
+          GENERATE_SOURCEMAP: "false"
+          REACT_APP_SITE_URL: https://trustyholding.com
+
+      - name: Check build output
+        run: |
+          test -f build/index.html
+          test -f build/404.html
+          test -f build/robots.txt
+          test -f build/sitemap.xml
+          test -f build/services/international-trade/index.html
+          grep -q '<link rel="canonical" href="https://trustyholding.com/freight-forwarding">' build/freight-forwarding/index.html

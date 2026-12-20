@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "es2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": "src",
+    "paths": {
+      "@assets/*": ["assets/*"], "@components/*": ["components/*"], "@constants/*": ["constants/*"],
+      "@contexts/*": ["contexts/*"], "@hooks/*": ["hooks/*"], "@layouts/*": ["layouts/*"],
+      "@navigations/*": ["navigations/*"], "@pages/*": ["pages/*"], "@utils/*": ["utils/*"],
+      "@apollo/*": ["apollo/*"], "@theme/*": ["theme/*"]
+    }
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,2 @@
+# Netlify: serve the pre-rendered page of each route, else the SPA shell.
+/*  /index.html  200
