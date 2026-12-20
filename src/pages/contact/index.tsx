@@ -13,8 +13,8 @@ export default function ContactPage() {
   const cards = [
     { Icon: Phone, label: t("contact.phone"), value: CONTACT.phone, href: `tel:${CONTACT.phone.replace(/\s/g, "")}`, ltr: true },
     { Icon: Mail, label: t("contact.email"), value: CONTACT.email, href: `mailto:${CONTACT.email}` },
-    { Icon: MapPin, label: t("contact.address"), value: CONTACT.address, href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CONTACT.mapQuery)}` },
-    { Icon: Clock, label: t("contact.hours"), value: CONTACT.hours }
+    { Icon: MapPin, label: t("contact.address"), value: CONTACT.address, href: CONTACT.mapUrl },
+    { Icon: Clock, label: t("contact.hours"), value: t("hoursValue") }
   ]
   return (
     <>

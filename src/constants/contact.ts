@@ -4,8 +4,10 @@ export const CONTACT = {
   whatsappDisplay: "+90 534 771 49 87",
   phone: "+90 534 771 49 87",
   email: "entrust@trustyholding.com",
-  address: "Aksaray Mah. Küçüklanga Cad. Peker İş Hanı No: 30, Kat: 3, Daire: 8, Fatih / İstanbul, Türkiye",
-  mapQuery: "Aksaray Mah. Küçüklanga Cad. No:30 Fatih İstanbul",
+  address: "Aksaray Mah. İnkılap Cad. Oto İş Hanı No: 43/1B04 (Dükkan 17), 34096 Fatih / İstanbul, Türkiye",
+  // Google Maps listing of the office (link shared by the owner) and the query used for the embedded map.
+  mapUrl: "https://maps.app.goo.gl/HgzeovACKLsUYPZP7",
+  mapQuery: "Trusty Holding, Aksaray, İnkılap Cd. Oto İş Hanı No: 43/1b04, 34096 Fatih/İstanbul",
   hours: "Mon – Sat · 09:00 – 19:00 (GMT+3)",
   socials: {
     linkedin: "https://www.linkedin.com/company/trustyholding",

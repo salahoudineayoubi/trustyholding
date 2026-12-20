@@ -56,7 +56,7 @@ export default function Footer() {
             <li className="flex gap-3"><Phone size={18} className="shrink-0 text-brand-300" /> <a dir="ltr" href={`tel:${CONTACT.phone.replace(/\s/g, "")}`} className="hover:text-white">{CONTACT.phone}</a></li>
             <li className="flex gap-3"><Mail size={18} className="shrink-0 text-brand-300" /> <a href={`mailto:${CONTACT.email}`} className="hover:text-white">{CONTACT.email}</a></li>
             <li className="flex gap-3"><MapPin size={18} className="mt-0.5 shrink-0 text-brand-300" /> {CONTACT.address}</li>
-            <li className="flex gap-3"><Clock size={18} className="shrink-0 text-brand-300" /> {CONTACT.hours}</li>
+            <li className="flex gap-3"><Clock size={18} className="shrink-0 text-brand-300" /> {t("hoursValue")}</li>
           </ul>
         </div>
       </div>

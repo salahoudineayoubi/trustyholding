@@ -28,13 +28,16 @@ export const ORGANIZATION_LD = {
   telephone: CONTACT.phone.replace(/\s/g, ""),
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Aksaray Mah. Küçüklanga Cad. Peker İş Hanı No: 30, Kat: 3, Daire: 8",
+    streetAddress: "Aksaray Mah. İnkılap Cad. Oto İş Hanı No: 43/1B04, Dükkan 17",
     addressLocality: "Fatih",
+    postalCode: "34096",
     addressRegion: "İstanbul",
     addressCountry: "TR"
   },
   openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "09:00", closes: "19:00" }],
   contactPoint: [{ "@type": "ContactPoint", telephone: `+${CONTACT.whatsapp}`, contactType: "sales", availableLanguage: ["English", "French", "Turkish", "Arabic"] }],
+  hasMap: CONTACT.mapUrl,
+  legalName: "Trusty İth. İhr. Mühendislik Danışmanlık Ltd. Şti.",
   areaServed: ["Africa", "Europe", "Middle East"],
   knowsAbout: ["Freight forwarding", "International trade", "Export from Türkiye", "Customs clearance", "Sourcing"],
   sameAs: Object.values(CONTACT.socials)

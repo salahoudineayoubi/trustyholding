@@ -30,8 +30,9 @@ const ORG = {
   "@context": "https://schema.org", "@type": ["Organization", "LocalBusiness"], "@id": `${SITE}/#organization`,
   name: "Trusty Holding", slogan: "Trust is the key", url: SITE, logo: `${SITE}/logo.png`, image: OG_DEFAULT,
   email: "entrust@trustyholding.com", telephone: "+905347714987",
-  address: { "@type": "PostalAddress", streetAddress: "Aksaray Mah. Küçüklanga Cad. Peker İş Hanı No: 30, Kat: 3, Daire: 8", addressLocality: "Fatih", addressRegion: "İstanbul", addressCountry: "TR" },
+  address: { "@type": "PostalAddress", streetAddress: "Aksaray Mah. İnkılap Cad. Oto İş Hanı No: 43/1B04, Dükkan 17", postalCode: "34096", addressLocality: "Fatih", addressRegion: "İstanbul", addressCountry: "TR" },
   openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "09:00", closes: "19:00" }],
+  hasMap: "https://maps.app.goo.gl/HgzeovACKLsUYPZP7", legalName: "Trusty İth. İhr. Mühendislik Danışmanlık Ltd. Şti.",
   areaServed: ["Africa", "Europe", "Middle East"],
   sameAs: ["https://www.linkedin.com/company/trustyholding", "https://www.instagram.com/trustyholding", "https://www.facebook.com/trustyholding", "https://www.youtube.com/channel/UC-9jnPmmNX-8XBn6FDtamfA"]
 }
