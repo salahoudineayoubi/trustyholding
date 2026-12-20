@@ -2,7 +2,7 @@ import React from "react"
 
 // Vector redraw of the Trusty Holding mark (framed "T" + wordmark).
 export default function Logo({ variant = "dark", showTagline = false, className = "" }: { variant?: "dark" | "light"; showTagline?: boolean; className?: string }) {
-  const word = variant === "light" ? "#FFFFFF" : "#0B2440"
+  const word = variant === "light" ? "#FFFFFF" : "rgb(var(--c-fg))"
   const sub = variant === "light" ? "rgba(255,255,255,.65)" : "#5B6B7F"
   return (
     <span className={`inline-flex items-center gap-3 ${className}`} dir="ltr">

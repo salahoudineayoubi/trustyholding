@@ -42,14 +42,14 @@ export default function FreightPage() {
           <div className="mt-14 grid gap-6 md:grid-cols-2">
             {modes.map(({ key, Icon, slot }, i) => (
               <Reveal key={key} delay={(i % 2) * 0.1}>
-                <article className="group h-full overflow-hidden rounded-[28px] border border-slate-200/70 bg-white transition hover:shadow-[0_30px_60px_-30px_rgba(7,24,43,.35)]">
+                <article className="group h-full overflow-hidden rounded-[28px] border border-line/70 bg-surface transition hover:shadow-[0_30px_60px_-30px_rgba(7,24,43,.35)]">
                   <div className="relative h-64 overflow-hidden">
                     <SmartImage slot={slot} alt={t(`freight.modes.${key}`)} width={640} aspect={0.5} className="h-full w-full transition duration-700 group-hover:scale-105" />
-                    <span className="absolute start-5 top-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-white text-brand-600 shadow-lg"><Icon size={22} /></span>
+                    <span className="absolute start-5 top-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-surface text-accent shadow-lg"><Icon size={22} /></span>
                   </div>
                   <div className="p-7 md:p-8">
-                    <h3 className="m-0 font-display text-2xl font-semibold text-ink-800">{t(`freight.modes.${key}`)}</h3>
-                    <p className="mt-3 leading-relaxed text-slate-600">{t(`freight.details.${key}`)}</p>
+                    <h3 className="m-0 font-display text-2xl font-semibold text-fg">{t(`freight.modes.${key}`)}</h3>
+                    <p className="mt-3 leading-relaxed text-muted">{t(`freight.details.${key}`)}</p>
                     <WhatsAppButton size="md" variant="dark" message={t("whatsapp.freightMode", { mode: t(`freight.modes.${key}`) })} label={t("cta.quoteThis")} className="mt-3" />
                   </div>
                 </article>
@@ -81,7 +81,7 @@ export default function FreightPage() {
         <div className="container-site">
           <SectionHeading align="center" eyebrow={t("freight.ports.eyebrow")} title={t("freight.ports.title")} />
           <Reveal className="mt-12 flex flex-wrap justify-center gap-3">
-            {ports.map((p) => <span key={p} className="rounded-full border border-slate-200 bg-white px-5 py-2.5 font-medium text-ink-800">{p}</span>)}
+            {ports.map((p) => <span key={p} className="rounded-full border border-line bg-surface px-5 py-2.5 font-medium text-fg">{p}</span>)}
           </Reveal>
         </div>
       </section>

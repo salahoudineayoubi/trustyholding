@@ -3,13 +3,27 @@
 @tailwind utilities;
 
 /* Tailwind preflight is off (MUI owns the reset): restore what border utilities need. */
-*, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: #e2e8f0; }
+/* Colour tokens (RGB triplets so Tailwind opacity modifiers work). Dark sections
+   (ink / ocean / photos) stay dark in both modes; these are the light surfaces. */
+:root {
+  color-scheme: light;
+  --c-page: 255 255 255; --c-surface: 255 255 255; --c-surface-2: 246 243 238; --c-surface-3: 241 245 249;
+  --c-tint: 232 247 251; --c-fg: 11 36 64; --c-muted: 71 85 105; --c-subtle: 148 163 184; --c-faint: 241 245 249;
+  --c-line: 226 232 240; --c-accent: 22 137 168;
+}
+html.dark {
+  color-scheme: dark;
+  --c-page: 6 17 30; --c-surface: 14 31 51; --c-surface-2: 9 23 40; --c-surface-3: 22 41 63;
+  --c-tint: 15 44 61; --c-fg: 230 238 246; --c-muted: 163 179 197; --c-subtle: 110 131 153; --c-faint: 26 46 69;
+  --c-line: 32 52 76; --c-accent: 108 202 226;
+}
+*, ::before, ::after { box-sizing: border-box; border-width: 0; border-style: solid; border-color: rgb(var(--c-line)); }
 button { font: inherit; }
 h1, h2, h3, h4, p { margin-top: 0; }
 
 :root { --header-h: 84px; }
 html { scroll-behavior: smooth; }
-body { font-family: Inter, "Noto Kufi Arabic", system-ui, sans-serif; color: #0B2440; background: #fff; -webkit-font-smoothing: antialiased; }
+body { font-family: Inter, "Noto Kufi Arabic", system-ui, sans-serif; color: rgb(var(--c-fg)); background: rgb(var(--c-page)); transition: background-color .3s, color .3s; -webkit-font-smoothing: antialiased; }
 [dir="rtl"] body, [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3 { font-family: "Noto Kufi Arabic", Sora, sans-serif !important; letter-spacing: 0 !important; }
 a { color: inherit; text-decoration: none; }
 img { max-width: 100%; display: block; }

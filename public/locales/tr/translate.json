@@ -220,6 +220,10 @@
     "rights": "Tüm hakları saklıdır",
     "tagline": "Güven anahtardır."
   },
+  "theme": {
+    "dark": "Karanlık mod",
+    "light": "Aydınlık mod"
+  },
   "hoursValue": "Pzt – Cmt · 09:00 – 19:00 (GMT+3)",
   "seo": {
     "defaultTitle": "Türkiye'den uluslararası ticaret ve taşımacılık",

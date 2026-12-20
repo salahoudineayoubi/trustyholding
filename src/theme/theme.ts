@@ -11,14 +11,17 @@ export const COLORS = {
   muted: "#5B6B7F"
 }
 
-export function buildTheme(direction: "ltr" | "rtl") {
+export function buildTheme(direction: "ltr" | "rtl", mode: "light" | "dark" = "light") {
+  const dark = mode === "dark"
   return createTheme({
     direction,
     palette: {
+      mode,
       primary: { main: COLORS.brand, dark: COLORS.brandDark, contrastText: "#fff" },
       secondary: { main: COLORS.ink, contrastText: "#fff" },
-      text: { primary: COLORS.ink800, secondary: COLORS.muted },
-      background: { default: "#fff" }
+      text: dark ? { primary: "#E6EEF6", secondary: "#A3B3C5" } : { primary: COLORS.ink800, secondary: COLORS.muted },
+      background: dark ? { default: "#06111E", paper: "#0E1F33" } : { default: "#fff", paper: "#fff" },
+      divider: dark ? "rgba(255,255,255,.08)" : "rgba(7,24,43,.08)"
     },
     shape: { borderRadius: 14 },
     typography: {
@@ -40,8 +43,8 @@ export function buildTheme(direction: "ltr" | "rtl") {
         }
       },
       MuiTextField: { defaultProps: { variant: "outlined", fullWidth: true } },
-      MuiOutlinedInput: { styleOverrides: { root: { borderRadius: 12, background: "#fff" } } },
-      MuiPaper: { styleOverrides: { rounded: { borderRadius: 18 } } },
+      MuiOutlinedInput: { styleOverrides: { root: { borderRadius: 12, background: dark ? "#0E1F33" : "#fff" } } },
+      MuiPaper: { styleOverrides: { root: { backgroundImage: "none" }, rounded: { borderRadius: 18 } } },
       MuiChip: { styleOverrides: { root: { fontWeight: 600 } } }
     }
   })

@@ -220,6 +220,10 @@
     "rights": "Tous droits réservés",
     "tagline": "La confiance est la clé."
   },
+  "theme": {
+    "dark": "Mode sombre",
+    "light": "Mode clair"
+  },
   "hoursValue": "Lun – Sam · 09h00 – 19h00 (GMT+3)",
   "seo": {
     "defaultTitle": "Commerce international & transit depuis la Turquie",

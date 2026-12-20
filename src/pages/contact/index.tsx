@@ -38,18 +38,18 @@ export default function ContactPage() {
           <div className="grid gap-5 sm:grid-cols-2 lg:col-span-7">
             {cards.map(({ Icon, label, value, href, ltr }, i) => (
               <Reveal key={label} delay={i * 0.06}>
-                <div className="h-full rounded-[28px] border border-slate-200/80 p-7">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-50 text-brand-600"><Icon size={22} /></span>
-                  <div className="mt-5 text-sm font-semibold uppercase tracking-wider text-slate-400">{label}</div>
-                  {href ? <a href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" dir={ltr ? "ltr" : undefined} className="mt-2 block text-lg font-medium text-ink-800 hover:text-brand-600">{value}</a>
-                    : <p className="mb-0 mt-2 text-lg font-medium text-ink-800">{value}</p>}
+                <div className="h-full rounded-[28px] border border-line/80 p-7">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-tint text-accent"><Icon size={22} /></span>
+                  <div className="mt-5 text-sm font-semibold uppercase tracking-wider text-subtle">{label}</div>
+                  {href ? <a href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noopener noreferrer" dir={ltr ? "ltr" : undefined} className="mt-2 block text-lg font-medium text-fg hover:text-accent">{value}</a>
+                    : <p className="mb-0 mt-2 text-lg font-medium text-fg">{value}</p>}
                 </div>
               </Reveal>
             ))}
           </div>
         </div>
         <Reveal className="container-site mt-10">
-          <div className="overflow-hidden rounded-[32px] border border-slate-200/80">
+          <div className="overflow-hidden rounded-[32px] border border-line/80">
             <iframe title="Trusty Holding — Istanbul" className="block h-[420px] w-full border-0 grayscale-[30%]" loading="lazy" referrerPolicy="no-referrer-when-downgrade"
               src={`https://www.google.com/maps?q=${encodeURIComponent(CONTACT.mapQuery)}&z=16&output=embed`} />
           </div>

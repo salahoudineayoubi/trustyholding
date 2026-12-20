@@ -220,6 +220,10 @@
     "rights": "All rights reserved",
     "tagline": "Trust is the key."
   },
+  "theme": {
+    "dark": "Dark mode",
+    "light": "Light mode"
+  },
   "hoursValue": "Mon – Sat · 09:00 – 19:00 (GMT+3)",
   "seo": {
     "defaultTitle": "International trade & freight forwarding from Türkiye",

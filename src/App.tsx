@@ -4,11 +4,13 @@ import CssBaseline from "@mui/material/CssBaseline"
 import { ThemeProvider } from "@mui/material/styles"
 import { DirectionProvider, useDirection } from "@theme/direction"
 import { buildTheme } from "@theme/theme"
+import { ColorModeProvider, useColorMode } from "@theme/color_mode"
 import router from "@navigations/router"
 
 function Themed() {
   const direction = useDirection()
-  const theme = useMemo(() => buildTheme(direction), [direction])
+  const { mode } = useColorMode()
+  const theme = useMemo(() => buildTheme(direction, mode), [direction, mode])
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
@@ -20,9 +22,11 @@ function Themed() {
 export default function App() {
   return (
     <Suspense fallback={<div className="min-h-screen bg-ink-900" />}>
-      <DirectionProvider>
-        <Themed />
-      </DirectionProvider>
+      <ColorModeProvider>
+        <DirectionProvider>
+          <Themed />
+        </DirectionProvider>
+      </ColorModeProvider>
     </Suspense>
   )
 }

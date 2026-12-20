@@ -138,20 +138,20 @@ export default function HomePage() {
       </section>
 
       {/* ---------- PROCESS ---------- */}
-      <section className="bg-sand py-24 md:py-32">
+      <section className="bg-surface-2 py-24 md:py-32">
         <div className="container-site">
           <SectionHeading align="center" eyebrow={t("home.process.eyebrow")} title={t("home.process.title")} intro={t("home.process.intro")} />
           <div className="relative mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             <div className="absolute inset-x-[12%] top-9 hidden h-px bg-gradient-to-r from-transparent via-brand-300 to-transparent lg:block" />
             {steps.map(({ Icon, key }, i) => (
               <Reveal key={key} delay={i * 0.1}>
-                <div className="relative h-full rounded-3xl bg-white p-7 shadow-[0_1px_0_rgba(7,24,43,.04),0_20px_40px_-20px_rgba(7,24,43,.15)]">
+                <div className="relative h-full rounded-3xl bg-surface p-7 shadow-[0_1px_0_rgba(7,24,43,.04),0_20px_40px_-20px_rgba(7,24,43,.15)]">
                   <div className="flex items-center justify-between">
                     <span className="flex h-[72px] w-[72px] items-center justify-center rounded-2xl bg-ink-800 text-white"><Icon size={28} strokeWidth={1.5} /></span>
-                    <span className="font-display text-5xl font-bold text-slate-100">0{key}</span>
+                    <span className="font-display text-5xl font-bold text-faint">0{key}</span>
                   </div>
-                  <h3 className="mb-2 mt-6 font-display text-xl font-semibold text-ink-800">{t(`home.process.steps.${key}.title`)}</h3>
-                  <p className="m-0 leading-relaxed text-slate-600">{t(`home.process.steps.${key}.text`)}</p>
+                  <h3 className="mb-2 mt-6 font-display text-xl font-semibold text-fg">{t(`home.process.steps.${key}.title`)}</h3>
+                  <p className="m-0 leading-relaxed text-muted">{t(`home.process.steps.${key}.text`)}</p>
                 </div>
               </Reveal>
             ))}
@@ -164,7 +164,7 @@ export default function HomePage() {
         <div className="container-site">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeading eyebrow={t("home.products.eyebrow")} title={t("home.products.title")} intro={t("home.products.intro")} />
-            <Link to="/products" className="inline-flex items-center gap-2 font-semibold text-brand-600 hover:text-brand-700">
+            <Link to="/products" className="inline-flex items-center gap-2 font-semibold text-accent hover:text-accent">
               {t("cta.allProducts")} <ArrowRight size={18} className="rtl:rotate-180" />
             </Link>
           </div>
@@ -202,9 +202,9 @@ export default function HomePage() {
             <div className="mt-10 grid gap-6 sm:grid-cols-2">
               {why.map(({ Icon, key }, i) => (
                 <Reveal key={key} delay={i * 0.08}>
-                  <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-50 text-brand-600"><Icon size={22} strokeWidth={1.6} /></span>
-                  <h3 className="mb-1.5 mt-4 font-display text-lg font-semibold text-ink-800">{t(`home.why.items.${key}.title`)}</h3>
-                  <p className="m-0 leading-relaxed text-slate-600">{t(`home.why.items.${key}.text`)}</p>
+                  <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-tint text-accent"><Icon size={22} strokeWidth={1.6} /></span>
+                  <h3 className="mb-1.5 mt-4 font-display text-lg font-semibold text-fg">{t(`home.why.items.${key}.title`)}</h3>
+                  <p className="m-0 leading-relaxed text-muted">{t(`home.why.items.${key}.text`)}</p>
                 </Reveal>
               ))}
             </div>

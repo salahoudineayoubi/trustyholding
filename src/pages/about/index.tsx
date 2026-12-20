@@ -27,8 +27,8 @@ export default function AboutPage() {
           <div>
             <SectionHeading eyebrow={t("about.story.eyebrow")} title={t("about.story.title")} />
             <Reveal delay={0.1}>
-              <p className="mt-6 text-lg leading-relaxed text-slate-600">{t("about.story.p1")}</p>
-              <p className="text-lg leading-relaxed text-slate-600">{t("about.story.p2")}</p>
+              <p className="mt-6 text-lg leading-relaxed text-muted">{t("about.story.p1")}</p>
+              <p className="text-lg leading-relaxed text-muted">{t("about.story.p2")}</p>
             </Reveal>
           </div>
           <Reveal className="grid grid-cols-2 gap-4">
@@ -55,10 +55,10 @@ export default function AboutPage() {
           <div className="mt-14 grid gap-6 lg:grid-cols-3">
             {pillars.map(({ key, Icon }, i) => (
               <Reveal key={key} delay={i * 0.1}>
-                <div className="h-full rounded-[28px] bg-sand p-8 md:p-10">
+                <div className="h-full rounded-[28px] bg-surface-2 p-8 md:p-10">
                   <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-ink-800 text-white"><Icon size={24} strokeWidth={1.6} /></span>
-                  <h3 className="mb-3 mt-7 font-display text-2xl font-semibold text-ink-800">{t(`about.pillars.${key}.title`)}</h3>
-                  <p className="m-0 leading-relaxed text-slate-600">{t(`about.pillars.${key}.text`)}</p>
+                  <h3 className="mb-3 mt-7 font-display text-2xl font-semibold text-fg">{t(`about.pillars.${key}.title`)}</h3>
+                  <p className="m-0 leading-relaxed text-muted">{t(`about.pillars.${key}.text`)}</p>
                 </div>
               </Reveal>
             ))}

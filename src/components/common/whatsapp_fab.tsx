@@ -18,7 +18,7 @@ export default function WhatsAppFab() {
         {bubble && (
           <motion.a href={whatsappLink(t("whatsapp.default"))} target="_blank" rel="noopener noreferrer"
             initial={{ opacity: 0, y: 10, scale: 0.95 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 10 }}
-            className="mb-2 hidden max-w-[230px] rounded-2xl rounded-br-sm bg-white px-4 py-3 text-sm text-ink-800 shadow-[0_15px_40px_rgba(7,24,43,.18)] sm:block">
+            className="mb-2 hidden max-w-[230px] rounded-2xl rounded-br-sm bg-surface px-4 py-3 text-sm text-fg shadow-[0_15px_40px_rgba(7,24,43,.18)] sm:block">
             <b className="block text-[13px] text-[#128C7E]">Trusty Holding</b>
             {t("whatsapp.bubble")}
           </motion.a>

@@ -26,17 +26,17 @@ function ProductCard({ p }: { p: Product }) {
   const L = useLocalized()
   const name = L(p.name)
   return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-[26px] border border-slate-200/70 bg-white transition hover:shadow-[0_30px_60px_-30px_rgba(7,24,43,.35)]">
+    <article className="group flex h-full flex-col overflow-hidden rounded-[26px] border border-line/70 bg-surface transition hover:shadow-[0_30px_60px_-30px_rgba(7,24,43,.35)]">
       <div className="relative h-56 overflow-hidden">
         <SmartImage slot={`category.${p.category}`} alt={name} width={480} aspect={0.6} className="h-full w-full transition duration-700 group-hover:scale-105" />
-        {p.featured && <span className="absolute start-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-700">{t("products.featured")}</span>}
+        {p.featured && <span className="absolute start-4 top-4 rounded-full bg-surface/95 px-3 py-1 text-xs font-bold uppercase tracking-wider text-accent">{t("products.featured")}</span>}
       </div>
       <div className="flex flex-1 flex-col p-6">
-        <h3 className="m-0 font-display text-lg font-semibold text-ink-800">{name}</h3>
-        <p className="mb-4 mt-2 flex-1 leading-relaxed text-slate-600">{L(p.summary)}</p>
-        <div className="mb-5 flex flex-wrap gap-2 text-xs font-semibold text-slate-500">
-          <span className="rounded-full bg-sand px-3 py-1">🇹🇷 {t("products.origin")}</span>
-          {p.moq && <span className="rounded-full bg-sand px-3 py-1">MOQ · {p.moq}</span>}
+        <h3 className="m-0 font-display text-lg font-semibold text-fg">{name}</h3>
+        <p className="mb-4 mt-2 flex-1 leading-relaxed text-muted">{L(p.summary)}</p>
+        <div className="mb-5 flex flex-wrap gap-2 text-xs font-semibold text-muted">
+          <span className="rounded-full bg-surface-2 px-3 py-1">🇹🇷 {t("products.origin")}</span>
+          {p.moq && <span className="rounded-full bg-surface-2 px-3 py-1">MOQ · {p.moq}</span>}
         </div>
         <WhatsAppButton size="md" message={t("whatsapp.product", { product: name })} label={t("cta.askPrice")} className="w-full" />
       </div>
@@ -56,7 +56,7 @@ export default function ProductsPage() {
   const title = found ? L(found.cat.name) : t("products.title")
   const heroSlot = (found ? `category.${found.cat.slug}` : "category.furniture") as PhotoSlot
 
-  const chip = (active: boolean) => `whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold transition ${active ? "bg-ink-800 text-white" : "bg-white text-ink-800 hover:bg-slate-100"}`
+  const chip = (active: boolean) => `whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold transition ${active ? "bg-ink-800 text-white dark:bg-brand-600" : "bg-surface text-fg hover:bg-surface-3"}`
 
   return (
     <>
@@ -68,7 +68,7 @@ export default function ProductsPage() {
         <WhatsAppButton message={t("whatsapp.sourcing")} label={t("cta.sourcing")} />
       </PageHero>
 
-      <section className="bg-sand py-6">
+      <section className="bg-surface-2 py-6">
         <div className="container-site flex gap-2 overflow-x-auto pb-1">
           <Link to="/products" className={chip(!found)}>{t("products.all")}</Link>
           {CATEGORIES.map((c) => <Link key={c.slug} to={`/products/${c.slug}`} className={chip(found?.cat.slug === c.slug || found?.parent?.slug === c.slug)}>{L(c.name)}</Link>)}
@@ -93,7 +93,7 @@ export default function ProductsPage() {
         <div className="container-site grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {products.map((p, i) => <Reveal key={p.slug} delay={(i % 3) * 0.07}><ProductCard p={p} /></Reveal>)}
         </div>
-        <p className="container-site mt-12 text-center text-slate-500">{t("products.more")}</p>
+        <p className="container-site mt-12 text-center text-muted">{t("products.more")}</p>
       </section>
       <CtaBand title={t("products.cta.title")} text={t("products.cta.text")} message={t("whatsapp.sourcing")} />
     </>
