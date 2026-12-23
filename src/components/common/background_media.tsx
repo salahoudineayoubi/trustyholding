@@ -11,7 +11,7 @@ function posterUrl(p: { cloudinary?: string; pexels?: number }) {
 // Full-bleed background: muted looping video over its poster, dark gradient for legibility.
 // Skeleton (wave) until the poster is loaded; the video fades in once it can play.
 // No video for reduced-motion users or data-saver connections (poster only).
-export default function BackgroundMedia({ videoSlot, imageSlot, overlay = "strong" }: { videoSlot?: VideoSlot; imageSlot?: PhotoSlot; overlay?: "strong" | "soft" | "left" }) {
+export default function BackgroundMedia({ videoSlot, imageSlot, imagePosition, overlay = "strong" }: { videoSlot?: VideoSlot; imageSlot?: PhotoSlot; imagePosition?: string; overlay?: "strong" | "soft" | "left" }) {
   const reduce = useReducedMotion()
   const ref = useRef<HTMLVideoElement>(null)
   const [posterLoaded, setPosterLoaded] = useState(false)
@@ -37,7 +37,7 @@ export default function BackgroundMedia({ videoSlot, imageSlot, overlay = "stron
           sx={{ position: "absolute", inset: 0, width: "100%", height: "100%", transform: "none", bgcolor: "rgba(255,255,255,.06)" }} />
       )}
       {poster && (
-        <img src={poster} alt="" onLoad={() => setPosterLoaded(true)}
+        <img src={poster} alt="" style={{ objectPosition: imagePosition }} onLoad={() => setPosterLoaded(true)}
           className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${posterLoaded ? "opacity-100" : "opacity-0"}`} />
       )}
       {play && v && (

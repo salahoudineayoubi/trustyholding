@@ -16,6 +16,7 @@ const SITE = (process.env.REACT_APP_SITE_URL || "https://trustyholding.com").rep
 const LANGS = ["en", "fr", "tr", "ar"]
 const content = require(path.join(ROOT, "src/constants/content.json"))
 const t = require(path.join(ROOT, "public/locales/en/translate.json"))
+const fr = require(path.join(ROOT, "public/locales/fr/translate.json"))
 const OG_DEFAULT = "https://images.pexels.com/photos/1117210/pexels-photo-1117210.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=630"
 const og = (id) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=630`
 
@@ -41,12 +42,19 @@ const crumbs = (items) => ({
   itemListElement: items.map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: `${SITE}${p}` }))
 })
 
+const isoLd = (x) => [
+  crumbs([[x.nav.home, "/"], [x.iso.nav, "/iso-certification"]]),
+  { "@context": "https://schema.org", "@type": "Service", serviceType: "ISO certification consulting", name: x.iso.nav, description: x.iso.subtitle, provider: orgRef },
+  { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: Object.values(x.iso.faq.items).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }
+]
+
 const routes = [
   { path: "/", title: `Trusty Holding — ${t.seo.defaultTitle}`, description: t.seo.defaultDescription, image: OG_DEFAULT, h1: `${t.home.hero.title1} ${t.home.hero.title2}`,
     ld: [ORG, { "@context": "https://schema.org", "@type": "WebSite", name: "Trusty Holding", url: SITE, inLanguage: LANGS }] },
   { path: "/freight-forwarding", title: `${t.freight.title} | Trusty Holding`, description: t.freight.subtitle, image: PHOTO["freight.sea"], h1: t.freight.title,
     ld: [crumbs([[t.nav.home, "/"], [t.nav.freight, "/freight-forwarding"]]), { "@context": "https://schema.org", "@type": "Service", serviceType: "Freight forwarding", name: t.freight.title, description: t.freight.subtitle, provider: orgRef }] },
   { path: "/products", title: `${t.products.title} | Trusty Holding`, description: t.products.subtitle, image: PHOTO["category.furniture"], h1: t.products.title, ld: [crumbs([[t.nav.home, "/"], [t.nav.products, "/products"]])] },
+  { path: "/iso-certification", title: `${t.iso.seoTitle} | Trusty Holding`, description: t.iso.subtitle, image: PHOTO["iso.hero"], h1: t.iso.title, navLabel: t.iso.nav, ld: isoLd(t) },
   { path: "/about", title: `${t.nav.about} | Trusty Holding`, description: t.about.subtitle, image: PHOTO["about.city"], h1: t.about.title, ld: [crumbs([[t.nav.home, "/"], [t.nav.about, "/about"]])] },
   { path: "/contact", title: `${t.nav.contact} | Trusty Holding`, description: t.contact.subtitle, image: PHOTO["about.istanbul"], h1: t.contact.title, ld: [crumbs([[t.nav.home, "/"], [t.nav.contact, "/contact"]])] },
   ...content.divisions.filter((d) => d.slug !== "freight-forwarding").map((d) => ({
@@ -62,8 +70,8 @@ const routes = [
 ]
 
 const template = fs.readFileSync(path.join(BUILD, "index.html"), "utf8")
-const nav = routes.slice(0, 5).concat(routes.filter((r) => r.path.startsWith("/services/")))
-  .map((r) => `<a href="${r.path}">${esc(r.h1)}</a>`).join(" · ")
+const nav = routes.slice(0, 6).concat(routes.filter((r) => r.path.startsWith("/services/")))
+  .map((r) => `<a href="${r.path}">${esc(r.navLabel || r.h1)}</a>`).join(" · ")
 
 function render(r) {
   const head = [
@@ -101,6 +109,14 @@ for (const r of routes) {
   fs.mkdirSync(dir, { recursive: true })
   fs.writeFileSync(path.join(dir, "index.html"), render(r))
 }
+// Short French link for ads (/certification-iso): French link preview, not in the
+// sitemap. The app then opens /iso-certification in French.
+const alias = path.join(BUILD, "certification-iso")
+fs.mkdirSync(alias, { recursive: true })
+fs.writeFileSync(path.join(alias, "index.html"), render({ path: "/certification-iso", title: `${fr.iso.seoTitle} | Trusty Holding`, description: fr.iso.subtitle, image: PHOTO["iso.hero"], h1: fr.iso.title, ld: isoLd(fr) })
+  .replace(/<html lang="?en"?/, '<html lang="fr"')
+  .replace(/<link rel="alternate" hreflang=[^>]*>\s*/g, "")
+  .replace('og:locale" content="en_US"', 'og:locale" content="fr_FR"').replace('og:locale:alternate" content="fr_FR"', 'og:locale:alternate" content="en_US"'))
 // 404 page: same shell, noindex.
 fs.writeFileSync(path.join(BUILD, "404.html"), render({ path: "/404", title: "Page not found | Trusty Holding", description: t.seo.defaultDescription, image: OG_DEFAULT, h1: t.notFound.title, ld: [] }).replace("index, follow, max-image-preview:large", "noindex, follow"))
 

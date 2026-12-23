@@ -13,10 +13,10 @@ export default function LanguageSelector({ light }: { light?: boolean }) {
       <button
         type="button"
         onClick={(e) => setAnchor(e.currentTarget)}
-        className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full border-0 bg-transparent px-3 py-2 text-sm font-semibold transition ${light ? "text-white hover:bg-white/10" : "text-fg hover:bg-surface-3"}`}
+        className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full border-0 bg-transparent px-2 py-2 text-sm sm:px-3 font-semibold transition ${light ? "text-white hover:bg-white/10" : "text-fg hover:bg-surface-3"}`}
         aria-label="Language"
       >
-        <Globe size={16} /> {current.short}
+        <Globe size={16} className="hidden sm:block" /> {current.short}
       </button>
       <Menu anchorEl={anchor} open={Boolean(anchor)} onClose={() => setAnchor(null)} disableScrollLock>
         {LANGUAGES.map((l) => (

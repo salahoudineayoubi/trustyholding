@@ -30,7 +30,9 @@
     "freightMode": "Hello Trusty Holding, I need a quote for {{mode}}.",
     "service": "Hello Trusty Holding, I am interested in your service: {{service}}.",
     "product": "Hello Trusty Holding, I would like a price for: {{product}}.",
-    "sourcing": "Hello Trusty Holding, I am looking for a product from Türkiye: "
+    "sourcing": "Hello Trusty Holding, I am looking for a product from Türkiye: ",
+    "iso": "Hello Trusty Holding, I would like information about your ISO certification support.",
+    "isoStandard": "Hello Trusty Holding, I would like a quote for {{standard}} certification."
   },
   "home": {
     "hero": {
@@ -232,5 +234,163 @@
   "notFound": {
     "title": "This page went off route.",
     "back": "Back to home"
+  },
+  "iso": {
+    "nav": "ISO certification",
+    "seoTitle": "ISO 9001, 14001, 45001, 22000 & 27001 certification support",
+    "title": "Don't let a missing ISO certificate shut you out of a market.",
+    "subtitle": "From Istanbul, Trusty Holding supports you in obtaining the ISO certifications that fit your business: win tenders, reassure partners and build credibility abroad.",
+    "ctaMain": "Discuss my certification",
+    "ctaForm": "Prepare my request",
+    "cardCta": "Request a quote",
+    "home": {
+      "eyebrow": "ISO certification",
+      "title": "An ISO certificate can decide a contract.",
+      "intro": "ISO 9001, 14001, 45001, 22000, ISO/IEC 27001: we support you from the first conversation to the certification audit.",
+      "cta": "See ISO certifications"
+    },
+    "benefits": {
+      "tenders": {
+        "title": "Bid for more tenders",
+        "text": "Many buyers ask for an ISO certificate in their selection criteria."
+      },
+      "trust": {
+        "title": "Reassure your partners",
+        "text": "A certificate from an independent body shows that your organisation is under control."
+      },
+      "world": {
+        "title": "Be credible abroad",
+        "text": "ISO standards are a common language understood by buyers worldwide."
+      }
+    },
+    "standards": {
+      "eyebrow": "The standards",
+      "title": "Which certification does your company need?",
+      "intro": "The five standards most in demand. Several can also be combined in a single management system.",
+      "items": {
+        "9001": {
+          "title": "Quality management",
+          "text": "Controlled processes and satisfied customers. The reference standard, for any size and any sector."
+        },
+        "14001": {
+          "title": "Environmental management",
+          "text": "Identify and reduce your environmental impacts, and keep track of your legal obligations."
+        },
+        "45001": {
+          "title": "Occupational health & safety",
+          "text": "Prevent accidents and protect your teams on site, in the workshop or in the warehouse."
+        },
+        "22000": {
+          "title": "Food safety",
+          "text": "Control hazards at every step of the food chain, from production to distribution."
+        },
+        "27001": {
+          "title": "Information security",
+          "text": "Protect your data and your customers' data through structured risk management."
+        }
+      },
+      "moreTitle": "And others for your sector",
+      "moreText": "Can't find your standard? Tell us what your customer or the tender requires.",
+      "more": {
+        "13485": "Medical devices",
+        "50001": "Energy",
+        "22301": "Business continuity",
+        "37001": "Anti-bribery",
+        "28000": "Supply chain security",
+        "haccp": "Food hygiene"
+      }
+    },
+    "sectors": {
+      "eyebrow": "Your sector",
+      "title": "The standards to look at first, industry by industry.",
+      "intro": "A starting point: the right choice depends on your activity and on what your customers ask for.",
+      "items": {
+        "construction": "Construction & public works",
+        "industry": "Industry & food processing",
+        "logistics": "Transport & logistics",
+        "health": "Healthcare & medical equipment",
+        "it": "IT & telecommunications",
+        "services": "Trade & services"
+      }
+    },
+    "process": {
+      "eyebrow": "The journey",
+      "title": "From first message to certificate.",
+      "intro": "A five-step journey with a contact who speaks your language.",
+      "steps": {
+        "1": {
+          "title": "First conversation",
+          "text": "Your activity, sites, headcount and target market: we identify the standard you need."
+        },
+        "2": {
+          "title": "Gap analysis",
+          "text": "We compare your practices with the standard's requirements and list the gaps to close."
+        },
+        "3": {
+          "title": "Implementation",
+          "text": "Processes, documents and responsibilities are adapted to your company, then put into daily use."
+        },
+        "4": {
+          "title": "Internal audit",
+          "text": "A dry run and a management review, so issues are fixed before the real audit."
+        },
+        "5": {
+          "title": "Certification audit",
+          "text": "An independent body carries out the two-stage audit and decides whether to issue the certificate."
+        }
+      }
+    },
+    "form": {
+      "eyebrow": "Your request",
+      "title": "Four details and the conversation starts.",
+      "text": "Choose what applies to you and your WhatsApp message is written automatically. You review it before sending.",
+      "standard": "Certification needed",
+      "sector": "Sector",
+      "country": "Country",
+      "size": "Headcount",
+      "unsure": "I don't know yet",
+      "other": "Other",
+      "submit": "Send on WhatsApp",
+      "note": "Nothing is stored on this website.",
+      "message": "Hello Trusty Holding, I would like support with an ISO certification.\nCertification: {{standard}}\nSector: {{sector}}\nCountry: {{country}}\nHeadcount: {{size}}"
+    },
+    "faq": {
+      "eyebrow": "Frequently asked questions",
+      "title": "What to know before you start.",
+      "items": {
+        "issuer": {
+          "q": "Who issues the ISO certificate?",
+          "a": "An independent certification body. ISO publishes the standards but does not certify, and Trusty Holding is not the certification body: we support you and prepare you for the audit. The final decision rests with that body."
+        },
+        "tender": {
+          "q": "Is ISO certification mandatory for tenders?",
+          "a": "It depends on the specifications. Some require it, others award extra points. Send us the relevant extract and we will check the standard, scope and type of accreditation requested."
+        },
+        "duration": {
+          "q": "How long does it take?",
+          "a": "It depends on your size, number of sites, the standard and what is already in place. We propose a schedule after the first conversation. If a deadline is approaching, mention it in your message."
+        },
+        "cost": {
+          "q": "How much does it cost?",
+          "a": "The budget covers the support and the certification body's audit. It varies mainly with headcount, sites and the standard. Write to us for a quote."
+        },
+        "validity": {
+          "q": "How long is the certificate valid?",
+          "a": "Usually three years, with a surveillance audit every year and a renewal audit before expiry."
+        },
+        "editions": {
+          "q": "What do the new 2026 editions change?",
+          "a": "ISO 14001:2026 was published in April 2026 and ISO 9001:2026 in September 2026. ISO 9001:2015 certificates remain valid until 30 September 2029 at the latest. If you are starting now, it makes sense to prepare for the new edition directly."
+        },
+        "abroad": {
+          "q": "My company is not in Türkiye. Is it possible?",
+          "a": "Yes, write to us and mention your country. We speak English, French, Turkish and Arabic, and will tell you what can be done remotely and what requires a site visit."
+        }
+      }
+    },
+    "cta": {
+      "title": "Tender coming up?",
+      "text": "Send us the certification required and the deadline. We will tell you where to start."
+    }
   }
 }

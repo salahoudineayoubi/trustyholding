@@ -21,6 +21,7 @@ npm run build      # dossier build/ à déployer (Netlify, Vercel, cPanel…)
 | Numéro WhatsApp, téléphone, e-mail, adresse, réseaux sociaux | `src/constants/contact.ts` |
 | Services, catégories, produits (4 langues) | `src/constants/content.ts` |
 | Textes de l'interface (4 langues) | `public/locales/{en,fr,tr,ar}/translate.json` |
+| Page Certification ISO : normes et secteurs (textes sous `iso` dans `translate.json`) | `src/constants/iso.ts` |
 | Photos et vidéos (par emplacement) | `src/constants/media.ts` |
 
 ## Images et vidéos → Cloudinary

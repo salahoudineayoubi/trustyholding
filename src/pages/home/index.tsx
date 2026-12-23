@@ -13,6 +13,7 @@ import CtaBand from "@components/common/cta_band"
 import { DIVISIONS, CATEGORIES, STATS } from "@constants/content"
 import { useLocalized } from "@utils/i18n_text"
 import Seo from "@components/seo"
+import { ISO_PATH, ISO_STANDARDS } from "@constants/iso"
 import { ORGANIZATION_LD, SITE_URL } from "@constants/seo"
 
 export default function HomePage() {
@@ -96,6 +97,25 @@ export default function HomePage() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* ---------- ISO CERTIFICATION ---------- */}
+      <section className="pb-24 md:pb-32">
+        <div className="container-site">
+          <Reveal className="grid overflow-hidden rounded-[32px] bg-surface-2 lg:grid-cols-2">
+            <div className="p-7 md:p-12 lg:p-14">
+              <SectionHeading eyebrow={t("iso.home.eyebrow")} title={t("iso.home.title")} intro={t("iso.home.intro")} />
+              <ul className="m-0 mt-7 flex list-none flex-wrap gap-2 p-0">
+                {ISO_STANDARDS.map(({ key, code }) => <li key={key} dir="ltr" className="rounded-full border border-line bg-surface px-4 py-2 text-sm font-semibold text-fg">{code}</li>)}
+              </ul>
+              <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-4">
+                <WhatsAppButton message={t("whatsapp.iso")} label={t("iso.ctaMain")} />
+                <Link to={ISO_PATH} className="inline-flex items-center gap-2 font-semibold text-accent">{t("iso.home.cta")} <ArrowRight size={18} className="rtl:rotate-180" /></Link>
+              </div>
+            </div>
+            <SmartImage slot="iso.audit" alt={t("iso.nav")} width={640} className="min-h-[300px] w-full" />
+          </Reveal>
         </div>
       </section>
 

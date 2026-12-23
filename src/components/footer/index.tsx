@@ -45,6 +45,7 @@ export default function Footer() {
           <ul className="m-0 list-none space-y-3 p-0">
             <li><Link to="/about" className="hover:text-white">{t("nav.about")}</Link></li>
             <li><Link to="/freight-forwarding" className="hover:text-white">{t("nav.freight")}</Link></li>
+            <li><Link to="/iso-certification" className="hover:text-white">{t("iso.nav")}</Link></li>
             <li><Link to="/products" className="hover:text-white">{t("nav.products")}</Link></li>
             <li><Link to="/contact" className="hover:text-white">{t("nav.contact")}</Link></li>
           </ul>

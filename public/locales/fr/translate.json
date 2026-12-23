@@ -30,7 +30,9 @@
     "freightMode": "Bonjour Trusty Holding, j'ai besoin d'un devis pour : {{mode}}.",
     "service": "Bonjour Trusty Holding, je suis intéressé(e) par votre service : {{service}}.",
     "product": "Bonjour Trusty Holding, je souhaiterais un prix pour : {{product}}.",
-    "sourcing": "Bonjour Trusty Holding, je recherche un produit en Turquie : "
+    "sourcing": "Bonjour Trusty Holding, je recherche un produit en Turquie : ",
+    "iso": "Bonjour Trusty Holding, je souhaite des informations sur vos accompagnements à la certification ISO.",
+    "isoStandard": "Bonjour Trusty Holding, je souhaite un devis pour la certification {{standard}}."
   },
   "home": {
     "hero": {
@@ -232,5 +234,163 @@
   "notFound": {
     "title": "Cette page a quitté sa route.",
     "back": "Retour à l'accueil"
+  },
+  "iso": {
+    "nav": "Certification ISO",
+    "seoTitle": "Certification ISO 9001, 14001, 45001, 22000, 27001 : accompagnement",
+    "title": "Ne laissez plus une certification ISO vous fermer les portes d'un marché.",
+    "subtitle": "Depuis Istanbul, Trusty Holding vous accompagne dans l'obtention des certifications ISO adaptées à votre activité : appels d'offres, partenaires commerciaux, crédibilité à l'international.",
+    "ctaMain": "Parler de ma certification",
+    "ctaForm": "Préparer ma demande",
+    "cardCta": "Demander un devis",
+    "home": {
+      "eyebrow": "Certifications ISO",
+      "title": "Un certificat ISO peut décider d'un marché.",
+      "intro": "ISO 9001, 14001, 45001, 22000, ISO/IEC 27001 : nous vous accompagnons du premier échange jusqu'à l'audit de certification.",
+      "cta": "Voir les certifications ISO"
+    },
+    "benefits": {
+      "tenders": {
+        "title": "Répondre à plus d'appels d'offres",
+        "text": "De nombreux donneurs d'ordre demandent un certificat ISO dans leurs critères de sélection."
+      },
+      "trust": {
+        "title": "Rassurer vos partenaires",
+        "text": "Un certificat délivré par un organisme indépendant prouve que votre organisation est maîtrisée."
+      },
+      "world": {
+        "title": "Être crédible à l'international",
+        "text": "Les normes ISO sont un langage commun, compris par les acheteurs du monde entier."
+      }
+    },
+    "standards": {
+      "eyebrow": "Les normes",
+      "title": "Quelle certification pour votre entreprise ?",
+      "intro": "Les cinq normes les plus demandées. Vous pouvez aussi en combiner plusieurs dans un même système de management.",
+      "items": {
+        "9001": {
+          "title": "Management de la qualité",
+          "text": "Des processus maîtrisés et des clients satisfaits. La norme de référence, valable pour toute taille et tout secteur."
+        },
+        "14001": {
+          "title": "Management environnemental",
+          "text": "Identifiez et réduisez vos impacts sur l'environnement, et suivez vos obligations réglementaires."
+        },
+        "45001": {
+          "title": "Santé et sécurité au travail",
+          "text": "Prévenez les accidents et protégez vos équipes, sur chantier, en atelier ou en entrepôt."
+        },
+        "22000": {
+          "title": "Sécurité des denrées alimentaires",
+          "text": "Maîtrisez les dangers à chaque étape de la chaîne alimentaire, de la production à la distribution."
+        },
+        "27001": {
+          "title": "Sécurité de l'information",
+          "text": "Protégez vos données et celles de vos clients grâce à une gestion structurée des risques."
+        }
+      },
+      "moreTitle": "Et d'autres selon votre secteur",
+      "moreText": "Vous ne trouvez pas votre norme ? Indiquez-nous l'exigence de votre client ou de l'appel d'offres.",
+      "more": {
+        "13485": "Dispositifs médicaux",
+        "50001": "Énergie",
+        "22301": "Continuité d'activité",
+        "37001": "Lutte contre la corruption",
+        "28000": "Sûreté de la chaîne logistique",
+        "haccp": "Hygiène alimentaire"
+      }
+    },
+    "sectors": {
+      "eyebrow": "Votre secteur",
+      "title": "Les normes à regarder en premier, métier par métier.",
+      "intro": "Un point de départ : le bon choix dépend de votre activité et de ce que demandent vos clients.",
+      "items": {
+        "construction": "BTP et travaux publics",
+        "industry": "Industrie et agroalimentaire",
+        "logistics": "Transport et logistique",
+        "health": "Santé et équipements médicaux",
+        "it": "Informatique et télécommunications",
+        "services": "Commerce et services"
+      }
+    },
+    "process": {
+      "eyebrow": "Le parcours",
+      "title": "Du premier message au certificat.",
+      "intro": "Un parcours en cinq étapes, avec un interlocuteur qui parle votre langue.",
+      "steps": {
+        "1": {
+          "title": "Premier échange",
+          "text": "Votre activité, vos sites, votre effectif et le marché visé : nous identifions la norme utile."
+        },
+        "2": {
+          "title": "État des lieux",
+          "text": "Nous comparons vos pratiques aux exigences de la norme et listons les écarts à combler."
+        },
+        "3": {
+          "title": "Mise en place",
+          "text": "Processus, documents et responsabilités sont adaptés à votre entreprise, puis appliqués au quotidien."
+        },
+        "4": {
+          "title": "Audit interne",
+          "text": "Une vérification à blanc et une revue de direction pour corriger avant le jour J."
+        },
+        "5": {
+          "title": "Audit de certification",
+          "text": "Un organisme indépendant réalise l'audit en deux phases et décide de délivrer le certificat."
+        }
+      }
+    },
+    "form": {
+      "eyebrow": "Votre demande",
+      "title": "Quatre informations, et la discussion démarre.",
+      "text": "Choisissez ce qui vous correspond : votre message WhatsApp est rédigé automatiquement. Vous le relisez avant l'envoi.",
+      "standard": "Certification souhaitée",
+      "sector": "Secteur d'activité",
+      "country": "Pays",
+      "size": "Effectif",
+      "unsure": "Je ne sais pas encore",
+      "other": "Autre",
+      "submit": "Envoyer sur WhatsApp",
+      "note": "Rien n'est enregistré sur ce site.",
+      "message": "Bonjour Trusty Holding, je souhaite être accompagné(e) pour une certification ISO.\nCertification : {{standard}}\nSecteur : {{sector}}\nPays : {{country}}\nEffectif : {{size}}"
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "title": "Ce qu'il faut savoir avant de se lancer.",
+      "items": {
+        "issuer": {
+          "q": "Qui délivre le certificat ISO ?",
+          "a": "Un organisme de certification indépendant. L'ISO publie les normes mais ne certifie pas, et Trusty Holding n'est pas l'organisme certificateur : nous vous accompagnons et vous préparons à l'audit. La décision finale appartient à l'organisme."
+        },
+        "tender": {
+          "q": "Une certification ISO est-elle obligatoire pour un appel d'offres ?",
+          "a": "Cela dépend du cahier des charges. Certains l'exigent, d'autres accordent des points supplémentaires. Envoyez-nous l'extrait concerné : nous vérifions la norme, le périmètre et le type d'accréditation demandés."
+        },
+        "duration": {
+          "q": "Combien de temps faut-il ?",
+          "a": "Cela dépend de votre taille, du nombre de sites, de la norme et de ce qui existe déjà. Nous vous proposons un calendrier après le premier échange. Si une date limite approche, indiquez-la dès votre message."
+        },
+        "cost": {
+          "q": "Combien ça coûte ?",
+          "a": "Le budget comprend l'accompagnement et l'audit de l'organisme de certification. Il varie surtout avec l'effectif, les sites et la norme. Écrivez-nous pour recevoir un devis."
+        },
+        "validity": {
+          "q": "Combien de temps le certificat est-il valable ?",
+          "a": "En général trois ans, avec un audit de surveillance chaque année et un audit de renouvellement avant l'échéance."
+        },
+        "editions": {
+          "q": "Que changent les nouvelles éditions 2026 ?",
+          "a": "ISO 14001:2026 est parue en avril 2026 et ISO 9001:2026 en septembre 2026. Les certificats ISO 9001:2015 restent valables au plus tard jusqu'au 30 septembre 2029. Si vous démarrez maintenant, autant préparer directement la nouvelle édition."
+        },
+        "abroad": {
+          "q": "Mon entreprise n'est pas en Turquie. Est-ce possible ?",
+          "a": "Oui, écrivez-nous en précisant votre pays. Nous échangeons en français, anglais, turc et arabe, et nous vous indiquons ce qui peut se faire à distance et ce qui demande une visite sur site."
+        }
+      }
+    },
+    "cta": {
+      "title": "Un appel d'offres en vue ?",
+      "text": "Envoyez-nous la certification demandée et la date limite. Nous vous dirons par où commencer."
+    }
   }
 }

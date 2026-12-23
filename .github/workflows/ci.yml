@@ -62,4 +62,6 @@ jobs:
           test -f build/robots.txt
           test -f build/sitemap.xml
           test -f build/services/international-trade/index.html
+          test -f build/iso-certification/index.html
+          test -f build/certification-iso/index.html
           grep -q '<link rel="canonical" href="https://trustyholding.com/freight-forwarding">' build/freight-forwarding/index.html

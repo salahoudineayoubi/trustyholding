@@ -30,7 +30,9 @@
     "freightMode": "Merhaba Trusty Holding, {{mode}} için teklif istiyorum.",
     "service": "Merhaba Trusty Holding, {{service}} hizmetinizle ilgileniyorum.",
     "product": "Merhaba Trusty Holding, şu ürün için fiyat almak istiyorum: {{product}}.",
-    "sourcing": "Merhaba Trusty Holding, Türkiye'den bir ürün arıyorum: "
+    "sourcing": "Merhaba Trusty Holding, Türkiye'den bir ürün arıyorum: ",
+    "iso": "Merhaba Trusty Holding, ISO belgelendirme desteğiniz hakkında bilgi almak istiyorum.",
+    "isoStandard": "Merhaba Trusty Holding, {{standard}} belgelendirmesi için teklif almak istiyorum."
   },
   "home": {
     "hero": {
@@ -232,5 +234,163 @@
   "notFound": {
     "title": "Bu sayfa rotasından çıktı.",
     "back": "Ana sayfaya dön"
+  },
+  "iso": {
+    "nav": "ISO belgelendirme",
+    "seoTitle": "ISO 9001, 14001, 45001, 22000 ve 27001 belgelendirme desteği",
+    "title": "Eksik bir ISO belgesi size pazarın kapılarını kapatmasın.",
+    "subtitle": "Trusty Holding, İstanbul'dan faaliyetinize uygun ISO belgelerini almanız için size destek olur: ihaleler, iş ortaklarının güveni ve uluslararası itibar.",
+    "ctaMain": "Belgelendirmeyi görüşelim",
+    "ctaForm": "Talebimi hazırla",
+    "cardCta": "Teklif iste",
+    "home": {
+      "eyebrow": "ISO belgelendirme",
+      "title": "Bir ISO belgesi, bir ihalenin sonucunu değiştirebilir.",
+      "intro": "ISO 9001, 14001, 45001, 22000, ISO/IEC 27001: ilk görüşmeden belgelendirme denetimine kadar yanınızdayız.",
+      "cta": "ISO belgelerini inceleyin"
+    },
+    "benefits": {
+      "tenders": {
+        "title": "Daha fazla ihaleye katılın",
+        "text": "Birçok alıcı, seçim kriterleri arasında ISO belgesi istiyor."
+      },
+      "trust": {
+        "title": "İş ortaklarınıza güven verin",
+        "text": "Bağımsız bir kuruluşun verdiği belge, kuruluşunuzun kontrol altında olduğunu gösterir."
+      },
+      "world": {
+        "title": "Yurt dışında itibar kazanın",
+        "text": "ISO standartları, dünyanın her yerindeki alıcıların anladığı ortak bir dildir."
+      }
+    },
+    "standards": {
+      "eyebrow": "Standartlar",
+      "title": "Şirketinize hangi belge gerekli?",
+      "intro": "En çok talep edilen beş standart. Birkaçını tek bir yönetim sisteminde birleştirmek de mümkün.",
+      "items": {
+        "9001": {
+          "title": "Kalite yönetimi",
+          "text": "Kontrollü süreçler, memnun müşteriler. Her ölçek ve sektör için temel standart."
+        },
+        "14001": {
+          "title": "Çevre yönetimi",
+          "text": "Çevresel etkilerinizi belirleyip azaltın, yasal yükümlülüklerinizi takip edin."
+        },
+        "45001": {
+          "title": "İş sağlığı ve güvenliği",
+          "text": "Şantiyede, atölyede veya depoda kazaları önleyin, ekiplerinizi koruyun."
+        },
+        "22000": {
+          "title": "Gıda güvenliği",
+          "text": "Üretimden dağıtıma, gıda zincirinin her adımında tehlikeleri kontrol edin."
+        },
+        "27001": {
+          "title": "Bilgi güvenliği",
+          "text": "Yapılandırılmış risk yönetimiyle kendi verilerinizi ve müşterilerinizin verilerini koruyun."
+        }
+      },
+      "moreTitle": "Sektörünüze göre diğerleri",
+      "moreText": "Aradığınız standardı bulamadınız mı? Müşterinizin veya ihalenin şartını bize iletin.",
+      "more": {
+        "13485": "Tıbbi cihazlar",
+        "50001": "Enerji",
+        "22301": "İş sürekliliği",
+        "37001": "Yolsuzlukla mücadele",
+        "28000": "Tedarik zinciri güvenliği",
+        "haccp": "Gıda hijyeni"
+      }
+    },
+    "sectors": {
+      "eyebrow": "Sektörünüz",
+      "title": "Sektör sektör, ilk bakılması gereken standartlar.",
+      "intro": "Bu bir başlangıç noktasıdır: doğru seçim, faaliyetinize ve müşterilerinizin taleplerine bağlıdır.",
+      "items": {
+        "construction": "İnşaat ve altyapı",
+        "industry": "Sanayi ve gıda üretimi",
+        "logistics": "Taşımacılık ve lojistik",
+        "health": "Sağlık ve tıbbi ekipman",
+        "it": "Bilişim ve telekomünikasyon",
+        "services": "Ticaret ve hizmetler"
+      }
+    },
+    "process": {
+      "eyebrow": "Süreç",
+      "title": "İlk mesajdan belgeye.",
+      "intro": "Dilinizi konuşan bir muhatapla beş adımlık bir süreç.",
+      "steps": {
+        "1": {
+          "title": "İlk görüşme",
+          "text": "Faaliyetiniz, tesisleriniz, çalışan sayınız ve hedef pazarınız: gereken standardı belirleriz."
+        },
+        "2": {
+          "title": "Mevcut durum analizi",
+          "text": "Uygulamalarınızı standardın şartlarıyla karşılaştırır, eksikleri listeleriz."
+        },
+        "3": {
+          "title": "Uygulama",
+          "text": "Süreçler, dokümanlar ve sorumluluklar şirketinize uyarlanır, günlük işleyişe alınır."
+        },
+        "4": {
+          "title": "İç denetim",
+          "text": "Asıl denetimden önce eksikleri gidermek için deneme denetimi ve yönetimin gözden geçirmesi."
+        },
+        "5": {
+          "title": "Belgelendirme denetimi",
+          "text": "Bağımsız bir kuruluş iki aşamalı denetimi yapar ve belgenin verilmesine karar verir."
+        }
+      }
+    },
+    "form": {
+      "eyebrow": "Talebiniz",
+      "title": "Dört bilgi yeterli, görüşme başlasın.",
+      "text": "Size uygun olanı seçin, WhatsApp mesajınız otomatik hazırlansın. Göndermeden önce kontrol edersiniz.",
+      "standard": "İstenen belge",
+      "sector": "Sektör",
+      "country": "Ülke",
+      "size": "Çalışan sayısı",
+      "unsure": "Henüz bilmiyorum",
+      "other": "Diğer",
+      "submit": "WhatsApp'tan gönder",
+      "note": "Bu sitede hiçbir bilgi kaydedilmez.",
+      "message": "Merhaba Trusty Holding, ISO belgelendirme için destek almak istiyorum.\nBelge: {{standard}}\nSektör: {{sector}}\nÜlke: {{country}}\nÇalışan sayısı: {{size}}"
+    },
+    "faq": {
+      "eyebrow": "Sık sorulan sorular",
+      "title": "Başlamadan önce bilmeniz gerekenler.",
+      "items": {
+        "issuer": {
+          "q": "ISO belgesini kim verir?",
+          "a": "Bağımsız bir belgelendirme kuruluşu. ISO standartları yayımlar ancak belge vermez. Trusty Holding de belgelendirme kuruluşu değildir: size destek olur ve sizi denetime hazırlarız. Nihai karar o kuruluşa aittir."
+        },
+        "tender": {
+          "q": "İhaleler için ISO belgesi zorunlu mu?",
+          "a": "Şartnameye bağlıdır. Bazıları zorunlu tutar, bazıları ek puan verir. İlgili bölümü bize gönderin: istenen standardı, kapsamı ve akreditasyon türünü kontrol edelim."
+        },
+        "duration": {
+          "q": "Ne kadar sürer?",
+          "a": "Şirketinizin büyüklüğüne, tesis sayısına, standarda ve mevcut duruma bağlıdır. İlk görüşmeden sonra bir takvim öneririz. Son tarih yaklaşıyorsa mesajınızda belirtin."
+        },
+        "cost": {
+          "q": "Maliyeti nedir?",
+          "a": "Bütçe, danışmanlık desteğini ve belgelendirme kuruluşunun denetimini kapsar. En çok çalışan sayısına, tesislere ve standarda göre değişir. Teklif için bize yazın."
+        },
+        "validity": {
+          "q": "Belge ne kadar geçerlidir?",
+          "a": "Genellikle üç yıl. Her yıl gözetim denetimi, süre bitmeden de yenileme denetimi yapılır."
+        },
+        "editions": {
+          "q": "2026 sürümleri neyi değiştiriyor?",
+          "a": "ISO 14001:2026 Nisan 2026'da, ISO 9001:2026 Eylül 2026'da yayımlandı. ISO 9001:2015 belgeleri en geç 30 Eylül 2029'a kadar geçerlidir. Şimdi başlıyorsanız doğrudan yeni sürüme hazırlanmak mantıklıdır."
+        },
+        "abroad": {
+          "q": "Şirketim Türkiye'de değil. Mümkün mü?",
+          "a": "Evet, ülkenizi belirterek bize yazın. Türkçe, İngilizce, Fransızca ve Arapça konuşuyoruz; nelerin uzaktan yapılabileceğini, nelerin yerinde ziyaret gerektirdiğini size bildiririz."
+        }
+      }
+    },
+    "cta": {
+      "title": "Yaklaşan bir ihaleniz mi var?",
+      "text": "İstenen belgeyi ve son tarihi bize gönderin. Nereden başlayacağınızı söyleyelim."
+    }
   }
 }

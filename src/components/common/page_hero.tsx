@@ -5,13 +5,13 @@ import BackgroundMedia from "./background_media"
 import Reveal from "./reveal"
 import type { PhotoSlot, VideoSlot } from "@constants/media"
 
-export default function PageHero({ title, subtitle, eyebrow, imageSlot, videoSlot, crumbs = [], children }: {
-  title: React.ReactNode; subtitle?: React.ReactNode; eyebrow?: string; imageSlot?: PhotoSlot; videoSlot?: VideoSlot
+export default function PageHero({ title, subtitle, eyebrow, imageSlot, imagePosition, videoSlot, crumbs = [], children }: {
+  title: React.ReactNode; subtitle?: React.ReactNode; eyebrow?: string; imageSlot?: PhotoSlot; imagePosition?: string; videoSlot?: VideoSlot
   crumbs?: { label: string; to?: string }[]; children?: React.ReactNode
 }) {
   return (
     <section className="relative isolate overflow-hidden pb-20 pt-[calc(var(--header-h)+80px)] text-white md:pb-28 md:pt-[calc(var(--header-h)+120px)]">
-      <BackgroundMedia imageSlot={imageSlot} videoSlot={videoSlot} overlay="left" />
+      <BackgroundMedia imageSlot={imageSlot} imagePosition={imagePosition} videoSlot={videoSlot} overlay="left" />
       <div className="container-site relative">
         {crumbs.length > 0 && (
           <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-1.5 text-sm text-white/60">

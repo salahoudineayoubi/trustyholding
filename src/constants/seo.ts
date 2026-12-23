@@ -39,12 +39,12 @@ export const ORGANIZATION_LD = {
   hasMap: CONTACT.mapUrl,
   legalName: "Trusty İth. İhr. Mühendislik Danışmanlık Ltd. Şti.",
   areaServed: ["Africa", "Europe", "Middle East"],
-  knowsAbout: ["Freight forwarding", "International trade", "Export from Türkiye", "Customs clearance", "Sourcing"],
+  knowsAbout: ["Freight forwarding", "International trade", "Export from Türkiye", "Customs clearance", "Sourcing", "ISO certification consulting"],
   sameAs: Object.values(CONTACT.socials)
 }
 
 export const ALL_ROUTES = [
-  "/", "/freight-forwarding", "/products", "/about", "/contact",
+  "/", "/freight-forwarding", "/products", "/iso-certification", "/about", "/contact",
   ...DIVISIONS.filter((d) => d.slug !== "freight-forwarding").map((d) => `/services/${d.slug}`),
   ...CATEGORIES.flatMap((c) => [`/products/${c.slug}`, ...c.children.map((x) => `/products/${x.slug}`)])
 ]
